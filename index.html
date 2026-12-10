@@ -7,8 +7,8 @@
   <!-- Primary SEO Meta Tags -->
   <title>Parmar Bharat Foundation Gandhinagar | પરમાર ભરત ફાઉન્ડેશન | parmarbharat</title>
   <meta name="title" content="Parmar Bharat Foundation Gandhinagar | પરમાર ભરત ફાઉન્ડેશન | parmarbharat" />
-  <meta name="description" content="Parmar Bharat Foundation (parmarbharat) in Gandhinagar, Gujarat (Reg No: E/177472) led by Bharatbhai Parmar. Dedicated to slum children food donation (Annadan), winter jackets, footwear distribution, education, and community welfare." />
-  <meta name="keywords" content="Parmar Bharat Foundation, parmarbharat, bharatparmar, parmarbharat gandhinagar, Parmar Bharat Foundation Gandhinagar, Bharatbhai Parmar, parmarbharat02, NGO in Gandhinagar Gujarat, food donation Gandhinagar, Annadan Seva Gujarat, પરમાર ભરત ફાઉન્ડેશન, ભરતભાઈ પરમાર ગાંધીનગર" />
+  <meta name="description" content="Parmar Bharat Foundation (parmarbharat) in Gandhinagar, Gujarat (Reg No: E/177472) led by Parmar Bharatbhai. Dedicated to slum children food donation (Annadan), winter jackets, footwear distribution, education, and community welfare." />
+  <meta name="keywords" content="Parmar Bharat Foundation, parmarbharat, bharatparmar, parmarbharat gandhinagar, Parmar Bharat Foundation Gandhinagar, Parmar Bharatbhai, parmarbharat02, NGO in Gandhinagar Gujarat, food donation Gandhinagar, Annadan Seva Gujarat, પરમાર ભરત ફાઉન્ડેશન, પરમાર ભરતભાઈ ગાંધીનગર" />
   <meta name="author" content="Parmar Bharat Foundation" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://parmarbharatfoundation.github.io/" />
@@ -17,10 +17,10 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://parmarbharatfoundation.github.io/" />
   <meta property="og:title" content="Parmar Bharat Foundation Gandhinagar | પરમાર ભરત ફાઉન્ડેશન" />
-  <meta property="og:description" content="Official website of Parmar Bharat Foundation (Reg No: E/177472), Gandhinagar, Gujarat. Join Bharatbhai Parmar's mission for slum children food drive, winter clothes, and humanitarian seva." />
-  <meta property="og:image" content="https://parmarbharatfoundation.github.io/logo.png" />
+  <meta property="og:description" content="Official website of Parmar Bharat Foundation (Reg No: E/177472), Gandhinagar, Gujarat. Join Parmar Bharatbhai's mission for slum children food drive, winter clothes, and humanitarian seva." />
+  <meta property="og:image" content="https://parmarbharatfoundation.github.io/mainhomelogo.png" />
 
-  <!-- Structured Data (JSON-LD NGO / Organization Schema for Google First Rank) -->
+  <!-- Structured Data (JSON-LD NGO / Organization Schema for Google Ranking) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,12 +28,12 @@
     "name": "Parmar Bharat Foundation",
     "alternateName": ["parmarbharat", "bharatparmar", "parmarbharat gandhinagar", "પરમાર ભરત ફાઉન્ડેશન"],
     "url": "https://parmarbharatfoundation.github.io/",
-    "logo": "https://parmarbharatfoundation.github.io/logo.png",
-    "image": "https://parmarbharatfoundation.github.io/3.jpeg",
+    "logo": "https://parmarbharatfoundation.github.io/mainhomelogo.png",
+    "image": "https://parmarbharatfoundation.github.io/pramarbharat.png",
     "description": "Registered Public Charitable Trust (Reg No: E/177472) in Gandhinagar, Gujarat serving slum children with nutritious meals, winter jackets, footwear, and educational support.",
     "founder": {
       "@type": "Person",
-      "name": "Bharatbhai Parmar"
+      "name": "Parmar Bharatbhai"
     },
     "address": {
       "@type": "PostalAddress",
@@ -53,6 +53,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <style>
     :root {
       --navy: #0f2942;
@@ -191,6 +192,8 @@
       border-top: 1px solid #e2e8f0;
       padding: 14px 16px 18px;
       box-shadow: 0 12px 25px rgba(15, 41, 66, 0.14);
+      max-height: 82vh;
+      overflow-y: auto;
     }
     .nav-drawer.open { display: block; animation: slideDown 0.25s ease; }
     @keyframes slideDown {
@@ -202,13 +205,13 @@
       margin: auto;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }
     .drawer-list a {
       text-decoration: none;
       color: var(--navy);
       font-weight: 700;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       padding: 10px 14px;
       border-radius: 12px;
       border-bottom: 1px solid #f1f5f9;
@@ -232,26 +235,36 @@
       padding: 12px;
     }
 
-    /* Hero Section */
+    /* Hero Section with Big Centered mainhomelogo.png */
     .hero {
       position: relative;
       background: linear-gradient(135deg, rgba(9, 26, 43, 0.91) 0%, rgba(15, 41, 66, 0.85) 55%, rgba(13, 148, 136, 0.84) 100%),
                   url('3.jpeg') center/cover no-repeat;
       color: #fff;
-      padding: 48px 16px 75px;
+      padding: 46px 16px 78px;
       text-align: center;
     }
     .hero-logo {
-      width: 105px;
-      height: 105px;
+      width: 155px;
+      height: 155px;
       border-radius: 50%;
-      background: #fff;
+      background: #ffffff;
       padding: 4px;
-      margin: 0 auto 14px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      margin: 0 auto 18px;
+      border: 4px solid #f59e0b;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4), 0 0 0 6px rgba(245, 158, 11, 0.22);
       overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
-    .hero-logo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); border-radius: 50%; }
+    .hero-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.06);
+      border-radius: 50%;
+    }
     .hero-badge {
       display: inline-block;
       background: rgba(217, 119, 6, 0.28);
@@ -281,6 +294,7 @@
     }
     .btn-gold { background: var(--gold); color: #fff; box-shadow: 0 4px 15px rgba(217, 119, 6, 0.4); }
     .btn-teal { background: var(--teal); color: #fff; }
+    .btn-navy { background: var(--navy); color: #fff; }
     .btn-wa { background: #25D366; color: #fff; }
     .btn-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
 
@@ -339,7 +353,7 @@
       border-radius: 16px;
       padding: 20px 14px;
     }
-   .founder-photo {
+    .founder-photo {
       width: 150px;
       height: 150px;
       border-radius: 50%;
@@ -354,7 +368,6 @@
       height: 100%;
       object-fit: cover;
       object-position: center 15%;
-      image-rendering: -webkit-optimize-contrast;
     }
     .verified-pill {
       display: inline-flex;
@@ -369,7 +382,7 @@
       border-radius: 20px;
       margin-bottom: 8px;
     }
-    .founder-card h3 { color: var(--navy); font-size: 1.25rem; font-weight: 800; }
+    .founder-card h3 { color: var(--navy); font-size: 1.22rem; font-weight: 800; }
     .founder-card .role { color: var(--teal); font-weight: 700; font-size: 0.86rem; margin-bottom: 10px; }
     .founder-links {
       display: flex;
@@ -407,10 +420,10 @@
     .td-item strong { color: var(--navy); display: block; font-size: 0.78rem; text-transform: uppercase; }
     .td-item a { color: var(--teal); font-weight: 700; text-decoration: none; word-break: break-all; }
 
-    /* Our Goal Grid */
+    /* 6 Core Focus Areas Grid */
     .goal-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 16px;
     }
     .goal-card {
@@ -419,7 +432,9 @@
       padding: 20px 16px;
       box-shadow: 0 6px 20px rgba(15, 41, 66, 0.06);
       border-top: 4px solid var(--teal);
+      transition: 0.25s;
     }
+    .goal-card:hover { transform: translateY(-3px); border-top-color: var(--gold); }
     .goal-icon {
       width: 46px; height: 46px;
       background: #e0f2fe; color: var(--navy);
@@ -462,7 +477,116 @@
     .sankalp-card p { color: var(--muted); font-size: 0.88rem; margin-bottom: 12px; }
     .s-price { font-size: 1.05rem; font-weight: 800; color: var(--teal); margin-bottom: 12px; }
 
-    /* Interactive Photo Gallery (Click to View Full Photo in Lightbox) */
+    /* CSR & Corporate / Group Seva Banner */
+    .csr-box {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border: 2px solid var(--teal);
+      border-radius: 18px;
+      padding: 26px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      align-items: center;
+    }
+
+    /* Instant Thank You Seva Certificate / Receipt Generator */
+    .cert-section-box {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 24px 16px;
+      box-shadow: 0 8px 28px rgba(15, 41, 66, 0.09);
+      border-top: 5px solid var(--gold);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      align-items: center;
+    }
+    .cert-form label { display: block; font-size: 0.84rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .cert-form input, .cert-form select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .cert-preview-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .seva-cert {
+      width: 100%;
+      max-width: 380px;
+      background: linear-gradient(180deg, #fffdf7 0%, #fffbeb 100%);
+      border: 4px double var(--gold);
+      border-radius: 16px;
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(15, 41, 66, 0.14);
+      position: relative;
+    }
+    .cert-head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border-bottom: 1.5px solid #fde68a;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+    .cert-head img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .cert-head h4 { font-size: 0.98rem; color: var(--navy); font-weight: 800; text-align: left; line-height: 1.2; }
+    .cert-head span { font-size: 0.68rem; color: var(--teal); font-weight: 700; display: block; text-align: left; }
+    .cert-title {
+      background: var(--navy);
+      color: #fbbf24;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+    .cert-donor {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 4px 0;
+      border-bottom: 1.5px dashed var(--gold);
+      display: inline-block;
+      padding: 0 12px 2px;
+    }
+    .cert-text { font-size: 0.82rem; color: #334155; margin: 8px 0; line-height: 1.5; }
+    .cert-amt-pill {
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 12px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .cert-sign {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-size: 0.72rem;
+      color: var(--muted);
+      border-top: 1px solid #fde68a;
+      padding-top: 8px;
+      margin-top: 6px;
+    }
+
+    /* Interactive Photo Gallery */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
@@ -590,7 +714,7 @@
       font-size: 0.84rem;
     }
 
-    /* Donation & Transparency Section */
+    /* Donation & Governance Transparency Section */
     .donate-box {
       background: linear-gradient(135deg, var(--navy-dark), var(--navy));
       color: #fff;
@@ -684,6 +808,24 @@
       word-break: break-all;
     }
 
+    /* Legal & Governance Compliance Strip */
+    .compliance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .comp-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 0.85rem;
+    }
+    .comp-card h4 { color: var(--navy); font-size: 0.95rem; margin-bottom: 4px; }
+    .comp-card p { color: var(--muted); font-size: 0.82rem; }
+
     /* Inquiry Form */
     .inquiry-box {
       background: #ffffff;
@@ -737,6 +879,30 @@
     .em { background: var(--navy); }
     .social-card i { font-size: 1.8rem; flex-shrink: 0; }
 
+    /* Policy Modal */
+    .policy-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 26, 43, 0.85);
+      z-index: 2100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .policy-modal.open { display: flex; }
+    .policy-box {
+      background: #fff;
+      max-width: 540px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 22px 18px;
+      border-top: 5px solid var(--gold);
+      position: relative;
+    }
+    .policy-box h3 { color: var(--navy); margin-bottom: 10px; }
+    .policy-box p { color: #334155; font-size: 0.9rem; margin-bottom: 10px; }
+
     /* Floating WhatsApp */
     .float-wa {
       position: fixed; bottom: 18px; right: 18px;
@@ -755,13 +921,29 @@
     }
     footer strong { color: #fff; }
     footer a { color: #fbbf24; text-decoration: none; }
+    .footer-policies {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .footer-policies button {
+      background: rgba(255,255,255,0.1);
+      color: #fde68a;
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 0.76rem;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
 
   <!-- Top Trust Strip -->
   <div class="trust-strip" data-i18n="top_strip">
-    ✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • 100% Trusted Seva
+    ✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • Transparent Grassroots Seva
   </div>
 
   <!-- Header with Hamburger Menu (☰) -->
@@ -787,15 +969,16 @@
       </div>
     </div>
 
-    <!-- Dropdown Menu Drawer (Opens on Hamburger Click) -->
+    <!-- Dropdown Menu Drawer -->
     <nav class="nav-drawer" id="navDrawer">
       <div class="drawer-list">
         <a href="#home" onclick="closeMenu()">🏠 <span data-i18n="m_home">મુખ્ય પૃષ્ઠ (Home)</span></a>
-        <a href="#profile" onclick="closeMenu()" class="highlight-box">👤 <span data-i18n="m_prof">સંસ્થાપક પરિચય & ટ્રસ્ટ પ્રોફાઇલ (Founder Profile)</span></a>
+        <a href="#profile" onclick="closeMenu()" class="highlight-box">👤 <span data-i18n="m_prof">સંસ્થાપક પરિચય & ટ્રસ્ટ પ્રોફાઇલ (Parmar Bharatbhai)</span></a>
+        <a href="#focus" onclick="closeMenu()">🎯 <span data-i18n="m_goal">અમારા ૬ મુખ્ય સેવા ક્ષેત્રો (Focus Areas)</span></a>
         <a href="#sankalp" onclick="closeMenu()">🎂 <span data-i18n="m_sankalp">જન્મદિવસ, શુભ પ્રસંગ & શ્રદ્ધાંજલિ સંકલ્પ</span></a>
-        <a href="#goal" onclick="closeMenu()">🎯 <span data-i18n="m_goal">અમારો ધ્યેય & 100% વિશ્વાસપાત્ર સંસ્થા</span></a>
+        <a href="#certificate" onclick="closeMenu()">📜 <span data-i18n="m_cert">સેવા સર્ટિફિકેટ / રસીદ ડાઉનલોડ કરો (Seva Receipt)</span></a>
         <a href="#gallery" onclick="closeMenu()">📸 <span data-i18n="m_gal">સેવા કાર્યોની ફોટો ગેલેરી (૧૦ રિયલ ફોટા)</span></a>
-        <a href="#yogdan" onclick="closeMenu()">🏦 <span data-i18n="m_don">દાન / બેંક & GPay વિગતો</span></a>
+        <a href="#yogdan" onclick="closeMenu()">🏦 <span data-i18n="m_don">દાન / બેંક, GPay & CSR સપોર્ટ</span></a>
         <a href="https://www.instagram.com/j/AbZB_Xd_gIhVybc_/" target="_blank" onclick="closeMenu()">📢 <span data-i18n="m_ch">Instagram Live સેવા ચેનલમાં જોડાઓ</span></a>
         <a href="volunteer.html" onclick="closeMenu()">🪪 <span data-i18n="m_vol">વોલેન્ટિયર ID કાર્ડ બનાવો (Volunteer Card)</span></a>
         <a href="#inquiry" onclick="closeMenu()" class="drawer-cta">🙏 <span data-i18n="m_cta">સેવા / દાન માટે WhatsApp પર જોડાઓ</span></a>
@@ -803,12 +986,12 @@
     </nav>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section with Big Centered mainhomelogo.png -->
   <section class="hero" id="home">
     <div class="hero-logo">
-      <img src="logo.png" alt="Parmar Bharat Foundation Gandhinagar">
+      <img src="mainhomelogo.png" onerror="this.src='logo.png'" alt="Parmar Bharat Foundation Official Emblem">
     </div>
-    <div class="hero-badge" data-i18n="hero_badge">ગાંધીનગર, ગુજરાત • રજી. નં. E/177472 • 100% વિશ્વાસપાત્ર સંસ્થા</div>
+    <div class="hero-badge" data-i18n="hero_badge">ગાંધીનગર, ગુજરાત • રજી. નં. E/177472 • વિશ્વાસપાત્ર સેવા સંસ્થા</div>
     <h2 data-i18n="hero_title">ચાલો આપણા બાળકોને આપણે મદદ કરીએ, આપણે નહીં કરીએ તો કોણ કરશે?</h2>
     <p data-i18n="hero_sub">ઝૂંપડપટ્ટીના ભૂખ્યા બાળકોને નિયમિત ભોજન, ગરીબ બહેનો-બાળકોને ચપ્પલ અને વસ્ત્ર વિતરણ, શિયાળામાં ગરમ જેકેટ-ધાબળા અને વડીલોની નિઃસ્વાર્થ સેવા — નાનામાં નાની મદદથી લઈને શુભ પ્રસંગો સુધી તમારો સહયોગ કોઈનું જીવન બદલી શકે છે.</p>
     <div class="hero-btns">
@@ -851,7 +1034,7 @@
     <div class="profile-box">
       <div class="founder-card">
         <div class="founder-photo">
-          <img src="pramarbharat.png" alt="Parmar Bharatbhai - Founder of Parmar Bharat Foundation Gandhinagar">
+          <img src="pramarbharat.png" onerror="this.src='3.jpeg'" alt="Parmar Bharatbhai - Founder of Parmar Bharat Foundation Gandhinagar">
         </div>
         <div class="verified-pill"><i class="fas fa-check-circle"></i> <span data-i18n="ver_badge">Verified Registered Trust</span></div>
         <h3 data-i18n="f_fullname">પરમાર ભરતભાઈ (Parmar Bharatbhai)</h3>
@@ -899,34 +1082,44 @@
     </div>
   </section>
 
-  <!-- Our Goal & 100% Trusted Place Section -->
-  <section class="section" id="goal">
+  <!-- 6 Core Focus Areas Section -->
+  <section class="section" id="focus">
     <div class="section-title">
-      <h2 data-i18n="goal_title">અમારો ધ્યેય અને સંકલ્પ (Our Goal & Trust)</h2>
+      <h2 data-i18n="goal_title">અમારા ૬ મુખ્ય સેવા ક્ષેત્રો (Focus Areas & Goal)</h2>
       <div class="line"></div>
-      <p data-i18n="goal_sub">પરમાર ભરત ફાઉન્ડેશન (Reg No: E/177472) એ એક 100% પારદર્શક અને વિશ્વાસપાત્ર સામાજિક સંસ્થા છે, જ્યાં તમારો દરેક રૂપિયો સીધો જરૂરિયાતમંદો સુધી પહોંચે છે.</p>
+      <p data-i18n="goal_sub">પરમાર ભરત ફાઉન્ડેશન (Reg No: E/177472) દ્વારા ગાંધીનગર અને આસપાસના વિસ્તારોમાં ચાલતા મુખ્ય માનવતાવાદી પ્રકલ્પો</p>
     </div>
 
     <div class="goal-grid">
       <div class="goal-card">
         <div class="goal-icon"><i class="fas fa-utensils"></i></div>
-        <h3 data-i18n="gl1_t">કોઈ બાળક ભૂખ્યું ન સૂવે</h3>
-        <p data-i18n="gl1_d">ગાંધીનગર અને આસપાસના ઝૂંપડપટ્ટી વિસ્તારોમાં રહેતા ગરીબ બાળકો અને વડીલોને નિયમિત ગરમ, પૌષ્ટિક ભોજન અને રાશન પહોંચાડવું.</p>
+        <h3 data-i18n="gl1_t">૧. અન્નદાન મહાદાન</h3>
+        <p data-i18n="gl1_d">ઝૂંપડપટ્ટી વિસ્તારોમાં રહેતા ભૂખ્યા બાળકો અને વડીલોને નિયમિત ગરમ થાળી ભોજન, નાસ્તો અને રાશન કિટ વિતરણ.</p>
       </div>
       <div class="goal-card">
-        <div class="goal-icon"><i class="fas fa-shield-alt"></i></div>
-        <h3 data-i18n="gl2_t">100% પારદર્શક અને વિશ્વાસપાત્ર</h3>
-        <p data-i18n="gl2_d">કોઈ વચેટિયા વગર સીધી ગ્રાઉન્ડ પર સેવા. દાન આપનાર દરેક દાતાને સેવા કાર્યના ફોટા-વીડિયો અને વિગત WhatsApp તથા Instagram પર બતાવવામાં આવે છે.</p>
+        <div class="goal-icon"><i class="fas fa-mitten"></i></div>
+        <h3 data-i18n="gl2_t">૨. શિયાળુ રક્ષણ અભિયાન</h3>
+        <p data-i18n="gl2_d">“ઠંડી બધાને લાગે છે, પણ રક્ષણ બધાને નથી મળતું” — ગરીબ બાળકોને ગરમ જેકેટ, બ્લેન્કેટ, ટોપી અને મોજા વિતરણ.</p>
       </div>
       <div class="goal-card">
-        <div class="goal-icon"><i class="fas fa-hand-holding-usd"></i></div>
-        <h3 data-i18n="gl3_t">નાનામાં નાની મદદ પણ આવકાર્ય</h3>
-        <p data-i18n="gl3_d">સેવા કરવા માટે મોટી રકમની જરૂર નથી — ₹51 કે ₹101 થી લઈને તમારી શક્તિ મુજબનો નાનકડો સહયોગ પણ કોઈના ચહેરા પર સ્મિત લાવે છે.</p>
+        <div class="goal-icon"><i class="fas fa-shoe-prints"></i></div>
+        <h3 data-i18n="gl3_t">૩. ફૂટવેર અને વસ્ત્ર વિતરણ</h3>
+        <p data-i18n="gl3_d">ઉઘાડા પગે ચાલતા જરૂરિયાતમંદ બહેનો અને બાળકોને ચપ્પલ (ફૂટવેર) અને સ્વચ્છ વસ્ત્રો પહોંચાડવાની પહેલ.</p>
       </div>
       <div class="goal-card">
-        <div class="goal-icon"><i class="fas fa-users"></i></div>
-        <h3 data-i18n="gl4_t">સેવાભાવી યુવાનોની ટીમ</h3>
-        <p data-i18n="gl4_d">સમાજમાં સેવા કરવા ઈચ્છતા યુવાનો, વિદ્યાર્થીઓ અને પરિવારોને સાથે જોડીને નિઃસ્વાર્થ માનવ સેવાની જ્યોત જગાવવી.</p>
+        <div class="goal-icon"><i class="fas fa-book-open"></i></div>
+        <h3 data-i18n="gl4_t">૪. બાળ શિક્ષણ અને સંસ્કાર</h3>
+        <p data-i18n="gl4_d">આર્થિક રીતે નબળા પરિવારોના બાળકોને ચોપડા, સ્કૂલ બેગ, પેન અને પ્રાથમિક શિક્ષણ માટે પ્રોત્સાહન.</p>
+      </div>
+      <div class="goal-card">
+        <div class="goal-icon"><i class="fas fa-heartbeat"></i></div>
+        <h3 data-i18n="gl5_t">૫. વડીલ અને પરિવાર સહાય</h3>
+        <p data-i18n="gl5_d">નિરાધાર વૃદ્ધ માતાઓ, બીમાર દર્દીઓ અને શ્રમજીવી પરિવારોને કટોકટીના સમયે તાત્કાલિક મદદ.</p>
+      </div>
+      <div class="goal-card">
+        <div class="goal-icon"><i class="fas fa-paw"></i></div>
+        <h3 data-i18n="gl6_t">૬. અબોલ જીવદયા & પર્યાવરણ</h3>
+        <p data-i18n="gl6_d">પક્ષીઓ માટે પાણીના કુંડા, અબોલ જીવોને ઘાસચારો-ખોરાક અને વૃક્ષારોપણ દ્વારા પ્રકૃતિ સંરક્ષણ.</p>
       </div>
     </div>
   </section>
@@ -998,7 +1191,79 @@
     </div>
   </section>
 
-  <!-- Interactive Photo Gallery (Click any photo to open Fullscreen Lightbox) -->
+  <!-- CSR & Group Seva Partnership Banner -->
+  <section class="section">
+    <div class="csr-box">
+      <div>
+        <span style="background:var(--navy); color:#fbbf24; padding:4px 12px; border-radius:14px; font-size:0.75rem; font-weight:800; display:inline-block; margin-bottom:8px;" data-i18n="csr_tag">🏢 CORPORATE / CSR & GROUP SEVA</span>
+        <h3 style="color:var(--navy); font-size:1.35rem; font-weight:800; margin-bottom:6px;" data-i18n="csr_title">કંપની, સોસાયટી કે કોલેજ ગ્રુપ સાથે મળીને મેગા સેવા અભિયાન કરો</h3>
+        <p style="color:#1e293b; font-size:0.92rem;" data-i18n="csr_desc">તમારી કંપની (CSR), બિઝનેસ, સોસાયટી કે મિત્ર મંડળ દ્વારા એકસાથે 100 થી 500 બાળકોના ભોજન, શિયાળુ જેકેટ કે ચપ્પલ વિતરણનું આયોજન કરો.</p>
+      </div>
+      <div style="text-align:center;">
+        <button class="btn btn-navy" onclick="sendSevaWA('Corporate / CSR / Group Mega Seva Drive', '')">
+          <i class="fas fa-handshake"></i> <span data-i18n="csr_btn">CSR / Group સેવા માટે સંપર્ક કરો</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instant Seva Certificate / Receipt Generator -->
+  <section class="section" id="certificate">
+    <div class="section-title">
+      <h2 data-i18n="cert_sec_t">ડિજિટલ સેવા સર્ટિફિકેટ / રસીદ મેળવો</h2>
+      <div class="line"></div>
+      <p data-i18n="cert_sec_d">યોગદાન આપ્યા બાદ તમારું નામ અને વિગત નાખીને Parmar Bharat Foundation નું સત્તાવાર આભાર સર્ટિફિકેટ ડાઉનલોડ કરો</p>
+    </div>
+
+    <div class="cert-section-box">
+      <div class="cert-form">
+        <label data-i18n="cf_name">દાતાનું પૂરું નામ (Donor Name) *</label>
+        <input type="text" id="cDonorName" placeholder="દા.ત. રાજેશભાઈ પટેલ" oninput="updateCert()">
+
+        <label data-i18n="cf_amt">સહયોગ રકમ (Contribution Amount)</label>
+        <input type="text" id="cAmount" placeholder="દા.ત. ₹501 / ₹1,100" oninput="updateCert()">
+
+        <label data-i18n="cf_occ">પ્રસંગ / સેવા સંકલ્પ (Occasion)</label>
+        <select id="cOccasion" onchange="updateCert()">
+          <option value="ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા">ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા</option>
+          <option value="જન્મદિવસ નિમિત્તે બાળ ભોજન સેવા">જન્મદિવસ નિમિત્તે બાળ ભોજન સેવા</option>
+          <option value="શુભ પ્રસંગ / લગ્નતિથિ સેવા સંકલ્પ">શુભ પ્રસંગ / લગ્નતિથિ સેવા સંકલ્પ</option>
+          <option value="સ્વજનની પુણ્યતિથિ શ્રદ્ધાંજલિ સેવા">સ્વજનની પુણ્યતિથિ શ્રદ્ધાંજલિ સેવા</option>
+          <option value="શિયાળુ જેકેટ અને ચપ્પલ વિતરણ સેવા">શિયાળુ જેકેટ અને ચપ્પલ વિતરણ સેવા</option>
+        </select>
+
+        <button type="button" class="btn btn-gold" style="width:100%; justify-content:center; margin-top:4px;" onclick="downloadCert()">
+          <i class="fas fa-download"></i> <span data-i18n="cf_btn">સર્ટિફિકેટ ડાઉનલોડ કરો (Download PNG)</span>
+        </button>
+      </div>
+
+      <!-- Live Certificate Preview -->
+      <div class="cert-preview-wrap">
+        <div class="seva-cert" id="sevaCertCard">
+          <div class="cert-head">
+            <img src="mainhomelogo.png" onerror="this.src='logo.png'" alt="Logo">
+            <div>
+              <h4>PARMAR BHARAT FOUNDATION</h4>
+              <span>Reg No: E/177472 • Gandhinagar, Gujarat</span>
+            </div>
+          </div>
+          <div class="cert-title">CERTIFICATE OF SEVA APPRECIATION</div>
+          <p style="font-size:0.78rem; color:#64748b;">આ સર્ટિફિકેટ સપ્રેમ એનાયત કરવામાં આવે છે:</p>
+          <div class="cert-donor" id="certDisplayDonor">શ્રી દાતાશ્રીનું નામ</div>
+          <p class="cert-text">
+            તેમના <strong id="certDisplayOcc" style="color:var(--navy);">ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા</strong> અંતર્ગત જરૂરિયાતમંદ બાળકોના કલ્યાણ માટે આપેલા નિઃસ્વાર્થ યોગદાન બદલ સંસ્થા હૃદયપૂર્વક આભાર વ્યક્ત કરે છે.
+          </p>
+          <div class="cert-amt-pill" id="certDisplayAmt">સેવા યોગદાન • Receipt #PBF-2026</div>
+          <div class="cert-sign">
+            <span>Date: <b id="certDate"></b></span>
+            <span style="text-align:right; color:var(--navy);"><b>Parmar Bharatbhai</b><br>Founder & President</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Photo Gallery -->
   <section class="section" id="gallery">
     <div class="section-title">
       <h2 data-i18n="gal_title">સેવા કાર્યોની ફોટો ગેલેરી (Click Photo to View)</h2>
@@ -1028,12 +1293,12 @@
     </div>
   </div>
 
-  <!-- Donation / Official Bank & NRI Section -->
+  <!-- Donation & Governance Transparency Section -->
   <section class="section" id="yogdan">
     <div class="donate-box">
       <div>
         <h2 style="font-size:1.6rem; margin-bottom:10px; color:#fbbf24;" data-i18n="don_title">સેવા કાર્યમાં તમારું દાન / યોગદાન આપો</h2>
-        <p style="color:#e2e8f0; font-size:0.93rem;" data-i18n="don_desc">આ વેબસાઇટ પર કોઈ કાર્ડ કે UPI PIN લેવામાં આવતો નથી — તમે સીધા તમારા GPay / PhonePe અથવા બેંક એકાઉન્ટ દ્વારા 100% સુરક્ષિત યોગદાન આપી શકો છો:</p>
+        <p style="color:#e2e8f0; font-size:0.93rem;" data-i18n="don_desc">આ વેબસાઇટ પર કોઈ કાર્ડ કે UPI PIN લેવામાં આવતો નથી — તમે સીધા તમારા GPay / PhonePe અથવા બેંક એકાઉન્ટ દ્વારા સુરક્ષિત યોગદાન આપી શકો છો:</p>
         <div class="upi-badge">
           <i class="fas fa-mobile-alt"></i> <strong>GPay / PhonePe / Paytm:</strong> <span style="color:#fde68a; font-weight:800;">9512457008</span>
         </div>
@@ -1077,6 +1342,22 @@
         </div>
       </div>
     </div>
+
+    <!-- Legal & Governance Compliance Cards -->
+    <div class="compliance-grid">
+      <div class="comp-card">
+        <h4><i class="fas fa-landmark" style="color:var(--teal);"></i> Registered Trust</h4>
+        <p>Public Charitable Trust registered under Reg No: <b>E/177472</b> in Gandhinagar, Gujarat.</p>
+      </div>
+      <div class="comp-card">
+        <h4><i class="fas fa-lock" style="color:var(--teal);"></i> Zero Gateway Commission</h4>
+        <p>We never store card/UPI secrets. Contributions go directly to the official trust account.</p>
+      </div>
+      <div class="comp-card">
+        <h4><i class="fas fa-video" style="color:var(--teal);"></i> Live Seva Proof</h4>
+        <p>Real photos and videos of ground drives are shared with donors on WhatsApp & Instagram.</p>
+      </div>
+    </div>
   </section>
 
   <!-- Inquiry Form -->
@@ -1114,6 +1395,7 @@
           <option value="સારા પ્રસંગ / લગ્નતિથિ નિમિત્તે સેવા સંકલ્પ">સારા પ્રસંગ / લગ્નતિથિ નિમિત્તે સેવા સંકલ્પ</option>
           <option value="સ્વજનની પુણ્યતિથિ / મૃત્યુ પાછળ શ્રદ્ધાંજલિ સેવા">સ્વજનની પુણ્યતિથિ / મૃત્યુ પાછળ શ્રદ્ધાંજલિ સેવા</option>
           <option value="ઝૂંપડપટ્ટીના બાળકોને ભોજન / ચપ્પલ / જેકેટ દાન">ઝૂંપડપટ્ટીના બાળકોને ભોજન / ચપ્પલ / જેકેટ દાન</option>
+          <option value="Corporate / CSR / Group Mega Seva Drive">Corporate / CSR / Group Mega Seva Drive</option>
           <option value="સ્વયંસેવક (Volunteer) તરીકે જોડાવા માટે">સ્વયંસેવક (Volunteer) તરીકે જોડાવા માટે</option>
           <option value="વિદેશથી (NRI) યોગદાન પૂછપરછ">વિદેશથી (NRI) યોગદાન પૂછપરછ</option>
         </select>
@@ -1174,6 +1456,15 @@
     </div>
   </section>
 
+  <!-- Policy Popup Modal -->
+  <div class="policy-modal" id="policyModal" onclick="if(event.target===this) closePolicy()">
+    <div class="policy-box">
+      <h3 id="polTitle"></h3>
+      <p id="polBody"></p>
+      <button class="btn btn-navy" style="padding:8px 18px; font-size:0.85rem;" onclick="closePolicy()">Close</button>
+    </div>
+  </div>
+
   <!-- Floating WhatsApp -->
   <a href="javascript:void(0)" onclick="openDirectSevaWA()" class="float-wa" aria-label="WhatsApp">
     <i class="fab fa-whatsapp"></i>
@@ -1182,12 +1473,71 @@
   <!-- Footer -->
   <footer>
     <p><strong>Parmar Bharat Foundation (પરમાર ભરત ફાઉન્ડેશન) — Gandhinagar, Gujarat</strong></p>
-    <p>Reg No: E/177472 | Founder: Bharatbhai Parmar | Helpline: <a href="tel:+919512457008">+91 95124 57008</a></p>
+    <p>Reg No: E/177472 | Founder: Parmar Bharatbhai | Helpline: <a href="tel:+919512457008">+91 95124 57008</a></p>
     <p>Email: <a href="mailto:parmarbharatfoundation2026@gmail.com">parmarbharatfoundation2026@gmail.com</a></p>
-    <p style="margin-top:8px; font-size:0.8rem;">© 2026 Parmar Bharat Foundation (parmarbharat). All Rights Reserved.</p>
+    <div class="footer-policies">
+      <button onclick="openPolicy('transparency')">Donation Transparency</button>
+      <button onclick="openPolicy('nri')">NRI / International Policy</button>
+      <button onclick="openPolicy('privacy')">Privacy & Terms</button>
+    </div>
+    <p style="margin-top:6px; font-size:0.8rem;">© 2026 Parmar Bharat Foundation (parmarbharat). All Rights Reserved.</p>
   </footer>
 
   <script>
+    // Set Today's Date on Certificate
+    const today = new Date();
+    document.getElementById('certDate').textContent = `${today.getDate()}/${today.getMonth()+1}/${today.getFullYear()}`;
+
+    // Live Certificate Update & Download
+    function updateCert() {
+      const donor = document.getElementById('cDonorName').value.trim();
+      const amt = document.getElementById('cAmount').value.trim();
+      const occ = document.getElementById('cOccasion').value;
+
+      document.getElementById('certDisplayDonor').textContent = donor || "શ્રી દાતાશ્રીનું નામ";
+      document.getElementById('certDisplayOcc').textContent = occ;
+      document.getElementById('certDisplayAmt').textContent = amt ? `સેવા યોગદાન: ${amt} • Receipt #PBF-2026` : `સેવા યોગદાન • Receipt #PBF-2026`;
+    }
+
+    function downloadCert() {
+      const donor = document.getElementById('cDonorName').value.trim();
+      if (!donor) {
+        alert("કૃપા કરીને પહેલા તમારું નામ લખો!");
+        return;
+      }
+      const card = document.getElementById('sevaCertCard');
+      html2canvas(card, { scale: 2, useCORS: true }).then(canvas => {
+        const link = document.createElement('a');
+        link.download = `PBF-Seva-Certificate-${donor.replace(/\s+/g, '_')}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+
+    // Policy Modal
+    const policies = {
+      transparency: {
+        title: "Donation Transparency & Utilization Policy",
+        body: "All voluntary contributions received by Parmar Bharat Foundation (Reg No: E/177472, Gandhinagar, Gujarat) go directly to the trust's official bank account (115012618425) and are utilized for slum children food drives, winter jackets, footwear, and educational materials. Ground photos and videos are shared with donors via WhatsApp and Instagram (@parmarbharat02)."
+      },
+      nri: {
+        title: "NRI & International Donors Guideline",
+        body: "Indian citizens living abroad (NRIs) wishing to support our grassroots initiatives in Gandhinagar may coordinate directly with Founder Parmar Bharatbhai on +91 95124 57008 (Call/WhatsApp) prior to initiating transfers so statutory compliance is properly followed."
+      },
+      privacy: {
+        title: "Privacy Policy & Terms",
+        body: "This website does not collect or store any credit card numbers, CVV, or UPI PINs. Information entered in the Volunteer or Inquiry forms is used solely to communicate with you on WhatsApp or Email regarding Parmar Bharat Foundation seva activities."
+      }
+    };
+    function openPolicy(key) {
+      document.getElementById('polTitle').textContent = policies[key].title;
+      document.getElementById('polBody').textContent = policies[key].body;
+      document.getElementById('policyModal').classList.add('open');
+    }
+    function closePolicy() {
+      document.getElementById('policyModal').classList.remove('open');
+    }
+
     // Hamburger Menu Toggle
     function toggleMenu() {
       const drawer = document.getElementById('navDrawer');
@@ -1258,18 +1608,19 @@
     // 3-Language Switcher
     const translations = {
       gu: {
-        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • 100% Trusted Seva",
+        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • Transparent Grassroots Seva",
         org_name: "પરમાર ભરત ફાઉન્ડેશન",
         m_home: "મુખ્ય પૃષ્ઠ (Home)",
-        m_prof: "સંસ્થાપક પરિચય & ટ્રસ્ટ પ્રોફાઇલ (Founder Profile)",
+        m_prof: "સંસ્થાપક પરિચય & ટ્રસ્ટ પ્રોફાઇલ (Parmar Bharatbhai)",
+        m_goal: "અમારા ૬ મુખ્ય સેવા ક્ષેત્રો (Focus Areas)",
         m_sankalp: "જન્મદિવસ, શુભ પ્રસંગ & શ્રદ્ધાંજલિ સંકલ્પ",
-        m_goal: "અમારો ધ્યેય & 100% વિશ્વાસપાત્ર સંસ્થા",
+        m_cert: "સેવા સર્ટિફિકેટ / રસીદ ડાઉનલોડ કરો (Seva Receipt)",
         m_gal: "સેવા કાર્યોની ફોટો ગેલેરી (૧૦ રિયલ ફોટા)",
-        m_don: "દાન / બેંક & GPay વિગતો",
+        m_don: "દાન / બેંક, GPay & CSR સપોર્ટ",
         m_ch: "Instagram Live સેવા ચેનલમાં જોડાઓ",
         m_vol: "વોલેન્ટિયર ID કાર્ડ બનાવો (Volunteer Card)",
         m_cta: "સેવા / દાન માટે WhatsApp પર જોડાઓ",
-        hero_badge: "ગાંધીનગર, ગુજરાત • રજી. નં. E/177472 • 100% વિશ્વાસપાત્ર સંસ્થા",
+        hero_badge: "ગાંધીનગર, ગુજરાત • રજી. નં. E/177472 • વિશ્વાસપાત્ર સેવા સંસ્થા",
         hero_title: "ચાલો આપણા બાળકોને આપણે મદદ કરીએ, આપણે નહીં કરીએ તો કોણ કરશે?",
         hero_sub: "ઝૂંપડપટ્ટીના ભૂખ્યા બાળકોને નિયમિત ભોજન, ગરીબ બહેનો-બાળકોને ચપ્પલ અને વસ્ત્ર વિતરણ, શિયાળામાં ગરમ જેકેટ-ધાબળા અને વડીલોની નિઃસ્વાર્થ સેવા — નાનામાં નાની મદદથી લઈને શુભ પ્રસંગો સુધી તમારો સહયોગ કોઈનું જીવન બદલી શકે છે.",
         btn_donate: "દાન / યોગદાન આપો",
@@ -1282,21 +1633,19 @@
         prof_title: "સંસ્થાપક પરિચય અને સત્તાવાર ટ્રસ્ટ પ્રોફાઇલ",
         prof_sub: "Parmar Bharat Foundation (parmarbharat) — ગાંધીનગર, ગુજરાતની રજીસ્ટર્ડ અને પારદર્શક સેવા સંસ્થા",
         ver_badge: "Verified Registered Trust",
-        f_fullname: "ભરતભાઈ પરમાર (Bharatbhai Parmar)",
+        f_fullname: "પરમાર ભરતભાઈ (Parmar Bharatbhai)",
         f_role: "Founder & President • Parmar Bharat Foundation",
         f_bio: "“પૈસા બેંકમાં રહી જશે, પણ કોઈ ભૂખ્યા બાળકને કરાવેલું ભોજન અને સેવા જ સાચી મૂડી છે.”",
         p_head: "સંસ્થાની સત્તાવાર અને કાયદેસર વિગતો (Official Trust Details)",
         p_desc: "ગાંધીનગર અને આસપાસના વિસ્તારોમાં નિઃસ્વાર્થ ભાવે કાર્યરત પરમાર ભરત ફાઉન્ડેશનની સંપૂર્ણ માહિતી નીચે મુજબ છે:",
-        goal_title: "અમારો ધ્યેય અને સંકલ્પ (Our Goal & Trust)",
-        goal_sub: "પરમાર ભરત ફાઉન્ડેશન (Reg No: E/177472) એ એક 100% પારદર્શક અને વિશ્વાસપાત્ર સામાજિક સંસ્થા છે, જ્યાં તમારો દરેક રૂપિયો સીધો જરૂરિયાતમંદો સુધી પહોંચે છે.",
-        gl1_t: "કોઈ બાળક ભૂખ્યું ન સૂવે",
-        gl1_d: "ગાંધીનગર અને આસપાસના ઝૂંપડપટ્ટી વિસ્તારોમાં રહેતા ગરીબ બાળકો અને વડીલોને નિયમિત ગરમ, પૌષ્ટિક ભોજન અને રાશન પહોંચાડવું.",
-        gl2_t: "100% પારદર્શક અને વિશ્વાસપાત્ર",
-        gl2_d: "કોઈ વચેટિયા વગર સીધી ગ્રાઉન્ડ પર સેવા. દાન આપનાર દરેક દાતાને સેવા કાર્યના ફોટા-વીડિયો અને વિગત WhatsApp તથા Instagram પર બતાવવામાં આવે છે.",
-        gl3_t: "નાનામાં નાની મદદ પણ આવકાર્ય",
-        gl3_d: "સેવા કરવા માટે મોટી રકમની જરૂર નથી — ₹51 કે ₹101 થી લઈને તમારી શક્તિ મુજબનો નાનકડો સહયોગ પણ કોઈના ચહેરા પર સ્મિત લાવે છે.",
-        gl4_t: "સેવાભાવી યુવાનોની ટીમ",
-        gl4_d: "સમાજમાં સેવા કરવા ઈચ્છતા યુવાનો, વિદ્યાર્થીઓ અને પરિવારોને સાથે જોડીને નિઃસ્વાર્થ માનવ સેવાની જ્યોત જગાવવી.",
+        goal_title: "અમારા ૬ મુખ્ય સેવા ક્ષેત્રો (Focus Areas & Goal)",
+        goal_sub: "પરમાર ભરત ફાઉન્ડેશન (Reg No: E/177472) દ્વારા ગાંધીનગર અને આસપાસના વિસ્તારોમાં ચાલતા મુખ્ય માનવતાવાદી પ્રકલ્પો",
+        gl1_t: "૧. અન્નદાન મહાદાન", gl1_d: "ઝૂંપડપટ્ટી વિસ્તારોમાં રહેતા ભૂખ્યા બાળકો અને વડીલોને નિયમિત ગરમ થાળી ભોજન, નાસ્તો અને રાશન કિટ વિતરણ.",
+        gl2_t: "૨. શિયાળુ રક્ષણ અભિયાન", gl2_d: "“ઠંડી બધાને લાગે છે, પણ રક્ષણ બધાને નથી મળતું” — ગરીબ બાળકોને ગરમ જેકેટ, બ્લેન્કેટ, ટોપી અને મોજા વિતરણ.",
+        gl3_t: "૩. ફૂટવેર અને વસ્ત્ર વિતરણ", gl3_d: "ઉઘાડા પગે ચાલતા જરૂરિયાતમંદ બહેનો અને બાળકોને ચપ્પલ (ફૂટવેર) અને સ્વચ્છ વસ્ત્રો પહોંચાડવાની પહેલ.",
+        gl4_t: "૪. બાળ શિક્ષણ અને સંસ્કાર", gl4_d: "આર્થિક રીતે નબળા પરિવારોના બાળકોને ચોપડા, સ્કૂલ બેગ, પેન અને પ્રાથમિક શિક્ષણ માટે પ્રોત્સાહન.",
+        gl5_t: "૫. વડીલ અને પરિવાર સહાય", gl5_d: "નિરાધાર વૃદ્ધ માતાઓ, બીમાર દર્દીઓ અને શ્રમજીવી પરિવારોને કટોકટીના સમયે તાત્કાલિક મદદ.",
+        gl6_t: "૬. અબોલ જીવદયા & પર્યાવરણ", gl6_d: "પક્ષીઓ માટે પાણીના કુંડા, અબોલ જીવોને ઘાસચારો-ખોરાક અને વૃક્ષારોપણ દ્વારા પ્રકૃતિ સંરક્ષણ.",
         sk_title: "શુભ પ્રસંગ અને શ્રદ્ધાંજલિ સેવા સંકલ્પ",
         sk_sub: "તમારા જીવનના ખાસ દિવસોને જરૂરિયાતમંદ બાળકોની દુઆઓ સાથે યાદગાર બનાવો — નાનામાં નાની સેવાથી લઈને મોટા સંકલ્પ સુધી",
         sk1_b: "🌱 નાની મદદ • મોટું પુણ્ય", sk1_t: "નાનામાં નાની સેવા યોગદાન", sk1_d: "તમારી શક્તિ મુજબ ગરીબ બાળકોના નાસ્તા, દૂધ, ફળ કે ચોપડા માટે નાનકડો સહયોગ આપો.", sk1_p: "₹51 / ₹101 / ₹251 થી શરૂ",
@@ -1304,10 +1653,20 @@
         sk3_b: "🎊 સારો / શુભ પ્રસંગ", sk3_t: "લગ્નતિથિ, નવું ઘર કે સફળતા", sk3_d: "તમારા પરિવારના કોઈપણ સારા પ્રસંગે ગરીબ બાળકોને ચપ્પલ, કપડાં, શિયાળુ જેકેટ અથવા ભોજન વિતરણ કરો.", sk3_p: "₹1,100 / ₹2,500 / ₹5,100+",
         sk4_b: "🙏 શ્રદ્ધાંજલિ / પુણ્યતિથિ સેવા", sk4_t: "સ્વજનની સ્મૃતિમાં અન્નદાન", sk4_d: "મૃત્યુ પાછળ કે વડીલોની પુણ્યતિથિ નિમિત્તે જરૂરિયાતમંદોને ભોજન, રાશન કિટ કે વસ્ત્રદાન કરી સાચી શ્રદ્ધાંજલિ આપો.", sk4_p: "₹1,100 / ₹2,100 / ₹5,100+",
         sk_btn: "સંકલ્પ માટે જોડાઓ",
+        csr_tag: "🏢 CORPORATE / CSR & GROUP SEVA",
+        csr_title: "કંપની, સોસાયટી કે કોલેજ ગ્રુપ સાથે મળીને મેગા સેવા અભિયાન કરો",
+        csr_desc: "તમારી કંપની (CSR), બિઝનેસ, સોસાયટી કે મિત્ર મંડળ દ્વારા એકસાથે 100 થી 500 બાળકોના ભોજન, શિયાળુ જેકેટ કે ચપ્પલ વિતરણનું આયોજન કરો.",
+        csr_btn: "CSR / Group સેવા માટે સંપર્ક કરો",
+        cert_sec_t: "ડિજિટલ સેવા સર્ટિફિકેટ / રસીદ મેળવો",
+        cert_sec_d: "યોગદાન આપ્યા બાદ તમારું નામ અને વિગત નાખીને Parmar Bharat Foundation નું સત્તાવાર આભાર સર્ટિફિકેટ ડાઉનલોડ કરો",
+        cf_name: "દાતાનું પૂરું નામ (Donor Name) *",
+        cf_amt: "સહયોગ રકમ (Contribution Amount)",
+        cf_occ: "પ્રસંગ / સેવા સંકલ્પ (Occasion)",
+        cf_btn: "સર્ટિફિકેટ ડાઉનલોડ કરો (Download PNG)",
         gal_title: "સેવા કાર્યોની ફોટો ગેલેરી (Click Photo to View)",
         gal_sub: "કોઈ પણ ફોટા પર ક્લિક કરીને મોટો ફોટો જુઓ અને તે સેવામાં જોડાઓ",
         don_title: "સેવા કાર્યમાં તમારું દાન / યોગદાન આપો",
-        don_desc: "આ વેબસાઇટ પર કોઈ કાર્ડ કે UPI PIN લેવામાં આવતો નથી — તમે સીધા તમારા GPay / PhonePe અથવા બેંક એકાઉન્ટ દ્વારા 100% સુરક્ષિત યોગદાન આપી શકો છો:",
+        don_desc: "આ વેબસાઇટ પર કોઈ કાર્ડ કે UPI PIN લેવામાં આવતો નથી — તમે સીધા તમારા GPay / PhonePe અથવા બેંક એકાઉન્ટ દ્વારા સુરક્ષિત યોગદાન આપી શકો છો:",
         nri_note: "🌍 For Out of India (NRI / International Donors): વિદેશથી યોગદાન આપવા માટે સીધો +91 95124 57008 પર Call અથવા WhatsApp કરો.",
         don_wa_btn: "WhatsApp પર સેવા યોગદાન માટે જોડાઓ",
         bank_head: "🏦 બેંક ખાતાની સત્તાવાર વિગતો",
@@ -1324,18 +1683,19 @@
         soc_sub: "Instagram ચેનલ, પેજ અને WhatsApp પર રોજિંદા સેવા કાર્યોના અપડેટ્સ મેળવો"
       },
       hi: {
-        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • 100% Trusted Seva",
+        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • Transparent Grassroots Seva",
         org_name: "परमार भरत फाउंडेशन",
         m_home: "मुख्य पृष्ठ (Home)",
-        m_prof: "संस्थापक परिचय & ट्रस्ट प्रोफाइल (Founder Profile)",
+        m_prof: "संस्थापक परिचय & ट्रस्ट प्रोफाइल (Parmar Bharatbhai)",
+        m_goal: "हमारे 6 मुख्य सेवा क्षेत्र (Focus Areas)",
         m_sankalp: "जन्मदिन, शुभ अवसर & श्रद्धांजलि संकल्प",
-        m_goal: "हमारा उद्देश्य & 100% विश्वसनीय संस्था",
+        m_cert: "सेवा सर्टिफिकेट / रसीद डाउनलोड करें (Seva Receipt)",
         m_gal: "सेवा कार्यों की फोटो गैलरी (10 फोटो)",
-        m_don: "दान / बैंक & GPay विवरण",
+        m_don: "दान / बैंक, GPay & CSR सपोर्ट",
         m_ch: "Instagram Live सेवा चैनल से जुड़ें",
         m_vol: "वॉलेन्टियर ID कार्ड बनाएं (Volunteer Card)",
         m_cta: "सेवा / दान के लिए WhatsApp पर जुड़ें",
-        hero_badge: "गांधीनगर, गुजरात • रजि. नं. E/177472 • 100% विश्वसनीय संस्था",
+        hero_badge: "गांधीनगर, गुजरात • रजि. नं. E/177472 • विश्वसनीय सेवा संस्था",
         hero_title: "चलो अपने बच्चों की हम मदद करें, हम नहीं करेंगे तो कौन करेगा?",
         hero_sub: "झुग्गी-बस्ती के भूखे बच्चों को नियमित भोजन, गरीब बहनों-बच्चों को चप्पल और वस्त्र वितरण, सर्दियों में गर्म जैकेट-कंबल और बुजुर्गों की निःस्वार्थ सेवा।",
         btn_donate: "दान / योगदान दें",
@@ -1348,21 +1708,19 @@
         prof_title: "संस्थापक परिचय एवं आधिकारिक ट्रस्ट प्रोफाइल",
         prof_sub: "Parmar Bharat Foundation (parmarbharat) — गांधीनगर, गुजरात की पंजीकृत एवं पारदर्शी सेवा संस्था",
         ver_badge: "Verified Registered Trust",
-        f_fullname: "भरतभाई परमार (Bharatbhai Parmar)",
+        f_fullname: "परमार भरतभाई (Parmar Bharatbhai)",
         f_role: "Founder & President • Parmar Bharat Foundation",
         f_bio: "“पैसा बैंक में रह जाएगा, पर किसी भूखे बच्चे को कराया हुआ भोजन और सेवा ही सच्ची पूंजी है।”",
         p_head: "संस्था का आधिकारिक एवं कानूनी विवरण (Official Trust Details)",
         p_desc: "गांधीनगर और आसपास के क्षेत्रों में निःस्वार्थ भाव से कार्यरत परमार भरत फाउंडेशन की पूरी जानकारी:",
-        goal_title: "हमारा उद्देश्य और संकल्प (Our Goal & Trust)",
-        goal_sub: "परमार भरत फाउंडेशन (Reg No: E/177472) एक 100% पारदर्शी और विश्वसनीय सामाजिक संस्था है।",
-        gl1_t: "कोई बच्चा भूखा न सोए",
-        gl1_d: "गांधीनगर और आसपास की झुग्गी-बस्तियों में बच्चों और बुजुर्गों को नियमित गर्म भोजन पहुँचाना।",
-        gl2_t: "100% पारदर्शी और विश्वसनीय",
-        gl2_d: "बिना किसी बिचौलिए के सीधे ग्राउंड पर सेवा। हर दाता को फोटो-वीडियो WhatsApp पर दिखाए जाते हैं।",
-        gl3_t: "छोटी से छोटी मदद भी स्वीकार्य",
-        gl3_d: "₹51 या ₹101 से लेकर आपकी क्षमता अनुसार छोटा सहयोग भी किसी के चेहरे पर मुस्कान लाता है।",
-        gl4_t: "सेवाभावी युवाओं की टीम",
-        gl4_d: "समाज में सेवा करने के इच्छुक युवाओं और परिवारों को जोड़कर मानव सेवा करना।",
+        goal_title: "हमारे 6 मुख्य सेवा क्षेत्र (Focus Areas & Goal)",
+        goal_sub: "परमार भरत फाउंडेशन (Reg No: E/177472) द्वारा गांधीनगर और आसपास के क्षेत्रों में चल रहे मुख्य मानवीय प्रकल्प",
+        gl1_t: "1. अन्नदान महादान", gl1_d: "झुग्गी-बस्तियों में रहने वाले भूखे बच्चों और बुजुर्गों को नियमित गर्म थाली भोजन, नाश्ता और राशन किट वितरण।",
+        gl2_t: "2. शीतकालीन सुरक्षा अभियान", gl2_d: "गरीब बच्चों को सर्दी से बचाने के लिए गर्म जैकेट, कंबल, टोपी और मोजे वितरण।",
+        gl3_t: "3. फुटवेयर और वस्त्र वितरण", gl3_d: "नंगे पैर चलने वाले ज़रूरतमंद बहनों और बच्चों को चप्पल (फुटवेयर) और वस्त्र पहुँचाने की पहल।",
+        gl4_t: "4. बाल शिक्षा और संस्कार", gl4_d: "आर्थिक रूप से कमजोर परिवारों के बच्चों को किताबें, स्कूल बैग और प्राथमिक शिक्षा के लिए प्रोत्साहन।",
+        gl5_t: "5. बुजुर्ग और परिवार सहायता", gl5_d: "निराश्रित वृद्ध माताओं, बीमार मरीजों और श्रमिक परिवारों को आपात समय में तुरंत मदद।",
+        gl6_t: "6. जीवदया एवं पर्यावरण", gl6_d: "पक्षियों के लिए पानी के पात्र, बेज़ुबान जीवों को चारा-भोजन और वृक्षारोपण द्वारा प्रकृति संरक्षण।",
         sk_title: "शुभ अवसर और श्रद्धांजलि सेवा संकल्प",
         sk_sub: "अपने जीवन के खास दिनों को ज़रूरतमंद बच्चों की दुआओं के साथ यादगार बनाएं",
         sk1_b: "🌱 छोटी मदद • बड़ा पुण्य", sk1_t: "छोटा सेवा योगदान", sk1_d: "गरीब बच्चों के नाश्ते, दूध, फल या किताबों के लिए छोटा सहयोग दें।", sk1_p: "₹51 / ₹101 / ₹251 से शुरू",
@@ -1370,10 +1728,20 @@
         sk3_b: "🎊 शुभ अवसर", sk3_t: "सालगिरह, नया घर या सफलता", sk3_d: "किसी भी शुभ अवसर पर बच्चों को चप्पल, कपड़े, जैकेट या भोजन वितरण करें।", sk3_p: "₹1,100 / ₹2,500 / ₹5,100+",
         sk4_b: "🙏 श्रद्धांजलि / पुण्यतिथि सेवा", sk4_t: "परिजन की स्मृति में अन्नदान", sk4_d: "पुण्यतिथि पर ज़रूरतमंदों को भोजन, राशन किट या वस्त्रदान कर श्रद्धांजलि दें।", sk4_p: "₹1,100 / ₹2,100 / ₹5,100+",
         sk_btn: "संकल्प से जुड़ें",
+        csr_tag: "🏢 CORPORATE / CSR & GROUP SEVA",
+        csr_title: "कंपनी, सोसाइटी या कॉलेज ग्रुप के साथ मिलकर मेगा सेवा अभियान करें",
+        csr_desc: "अपनी कंपनी (CSR), बिजनेस या मित्र मंडल द्वारा एक साथ 100 से 500 बच्चों के भोजन, जैकेट या चप्पल वितरण का आयोजन करें।",
+        csr_btn: "CSR / Group सेवा के लिए संपर्क करें",
+        cert_sec_t: "डिजिटल सेवा सर्टिफिकेट / रसीद प्राप्त करें",
+        cert_sec_d: "योगदान देने के बाद अपना नाम और विवरण डालकर Parmar Bharat Foundation का आधिकारिक आभार सर्टिफिकेट डाउनलोड करें",
+        cf_name: "दाता का पूरा नाम (Donor Name) *",
+        cf_amt: "सहयोग राशि (Contribution Amount)",
+        cf_occ: "अवसर / सेवा संकल्प (Occasion)",
+        cf_btn: "सर्टिफिकेट डाउनलोड करें (Download PNG)",
         gal_title: "सेवा कार्यों की फोटो गैलरी (Click Photo to View)",
         gal_sub: "किसी भी फोटो पर क्लिक करके बड़ा फोटो देखें और उस सेवा से जुड़ें",
         don_title: "सेवा कार्य में अपना दान / योगदान दें",
-        don_desc: "इस वेबसाइट पर कोई कार्ड या UPI PIN नहीं लिया जाता — आप सीधे अपने GPay / PhonePe या बैंक खाते से 100% सुरक्षित योगदान कर सकते हैं:",
+        don_desc: "इस वेबसाइट पर कोई कार्ड या UPI PIN नहीं लिया जाता — आप सीधे अपने GPay / PhonePe या बैंक खाते से सुरक्षित योगदान कर सकते हैं:",
         nri_note: "🌍 For Out of India (NRI / International Donors): विदेश से योगदान देने के लिए सीधे +91 95124 57008 पर Call या WhatsApp करें।",
         don_wa_btn: "WhatsApp पर सेवा योगदान के लिए जुड़ें",
         bank_head: "🏦 बैंक खाते का आधिकारिक विवरण",
@@ -1390,18 +1758,19 @@
         soc_sub: "Instagram चैनल, पेज और WhatsApp पर दैनिक सेवा कार्यों के अपडेट पाएं"
       },
       en: {
-        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • 100% Trusted Seva",
+        top_strip: "✅ Registered Public Charitable Trust (Reg No: E/177472) • Gandhinagar, Gujarat • Transparent Grassroots Seva",
         org_name: "Parmar Bharat Foundation",
         m_home: "Home",
-        m_prof: "Founder & Official Trust Profile",
+        m_prof: "Founder & Official Trust Profile (Parmar Bharatbhai)",
+        m_goal: "Our 6 Core Focus Areas",
         m_sankalp: "Birthday, Occasion & Memorial Seva",
-        m_goal: "Our Goal & 100% Trusted Organization",
+        m_cert: "Download Seva Certificate / Receipt",
         m_gal: "Photo Gallery (10 Real Ground Photos)",
-        m_don: "Donate / Bank & GPay Details",
+        m_don: "Donate / Bank, GPay & CSR Support",
         m_ch: "Join Instagram Live Seva Channel",
         m_vol: "Create Volunteer ID Card",
         m_cta: "Connect on WhatsApp for Seva / Donation",
-        hero_badge: "Gandhinagar, Gujarat • Reg No: E/177472 • 100% Trusted Organization",
+        hero_badge: "Gandhinagar, Gujarat • Reg No: E/177472 • Registered Service Organization",
         hero_title: "Let's Help Our Children Together — If Not Us, Who Will?",
         hero_sub: "Regular nutritious meals for slum children, footwear & clothes distribution, winter jackets & blankets, and selfless care for elders — from small contributions to family milestones.",
         btn_donate: "Donate Now",
@@ -1414,21 +1783,19 @@
         prof_title: "Founder & Official Trust Profile",
         prof_sub: "Parmar Bharat Foundation (parmarbharat) — Registered & Transparent Grassroots NGO in Gandhinagar, Gujarat",
         ver_badge: "Verified Registered Trust",
-        f_fullname: "Bharatbhai Parmar",
+        f_fullname: "Parmar Bharatbhai",
         f_role: "Founder & President • Parmar Bharat Foundation",
         f_bio: "“Money stays in the bank, but feeding a hungry child and serving humanity is the true wealth of life.”",
         p_head: "Official & Legal Trust Details",
         p_desc: "Complete verified credentials of Parmar Bharat Foundation operating across Gandhinagar and nearby villages:",
-        goal_title: "Our Goal & 100% Trusted Seva Promise",
-        goal_sub: "Parmar Bharat Foundation (Reg No: E/177472) is a registered, transparent grassroots trust where every rupee directly reaches people in need.",
-        gl1_t: "Zero Hunger for Slum Children",
-        gl1_d: "Providing regular warm, nutritious meals and grocery kits to underprivileged children and elderly families.",
-        gl2_t: "100% Transparent & Trusted",
-        gl2_d: "Direct ground-level service with zero middlemen. Every donor receives real photos and videos on WhatsApp.",
-        gl3_t: "Every Small Help Matters",
-        gl3_d: "Even a small contribution starting from ₹51 or ₹101 brings a smile to a child's face.",
-        gl4_t: "Dedicated Youth Volunteer Force",
-        gl4_d: "Uniting compassionate youth, students, and families to actively serve humanity on the ground.",
+        goal_title: "Our 6 Core Focus Areas",
+        goal_sub: "Key humanitarian programs led by Parmar Bharat Foundation (Reg No: E/177472) across Gandhinagar",
+        gl1_t: "1. Annadan Mahadan (Food Drive)", gl1_d: "Regular warm meal thalis, nutritious snacks, and grocery kits for hungry slum children and elderly families.",
+        gl2_t: "2. Winter Protection Drive", gl2_d: "Distributing warm jackets, blankets, woolen caps, and gloves to protect street children from winter cold.",
+        gl3_t: "3. Footwear & Clothes Aid", gl3_d: "Providing slippers (footwear) and clean clothing to barefoot women and children in underserved areas.",
+        gl4_t: "4. Child Education & Values", gl4_d: "Supporting underprivileged students with notebooks, school bags, stationery, and moral guidance.",
+        gl5_t: "5. Elders & Family Relief", gl5_d: "Immediate assistance for destitute elderly mothers, medical patients, and daily-wage families in crisis.",
+        gl6_t: "6. Animal Welfare & Nature", gl6_d: "Water bowls for birds, fodder and food for stray animals, and tree plantation drives.",
         sk_title: "Special Occasions & Memorial Seva Sankalp",
         sk_sub: "Make your family milestones memorable with the blessings of underprivileged children",
         sk1_b: "🌱 Small Help • Big Blessing", sk1_t: "Small Seva Contribution", sk1_d: "Contribute any small amount towards snacks, milk, fruits, or stationery for slum kids.", sk1_p: "Starts from ₹51 / ₹101 / ₹251",
@@ -1436,6 +1803,16 @@
         sk3_b: "🎊 Auspicious Occasion", sk3_t: "Anniversary, New Home or Success", sk3_d: "Mark any happy occasion by sponsoring footwear, clothes, jackets, or meals.", sk3_p: "₹1,100 / ₹2,500 / ₹5,100+",
         sk4_b: "🙏 Memorial / Shradhanjali Seva", sk4_t: "In Loving Memory of Loved Ones", sk4_d: "Offer tribute on a loved one's death anniversary through food or ration donation.", sk4_p: "₹1,100 / ₹2,100 / ₹5,100+",
         sk_btn: "Join This Sankalp",
+        csr_tag: "🏢 CORPORATE / CSR & GROUP SEVA",
+        csr_title: "Partner With Your Company, Society, or College Group for a Mega Drive",
+        csr_desc: "Organize a group sponsorship for 100 to 500 children's meals, winter jackets, or footwear distribution with full ground media coverage.",
+        csr_btn: "Connect for CSR / Group Seva",
+        cert_sec_t: "Download Digital Seva Certificate / Receipt",
+        cert_sec_d: "Enter your name and contribution details below to generate and download your official appreciation certificate",
+        cf_name: "Donor Full Name *",
+        cf_amt: "Contribution Amount",
+        cf_occ: "Occasion / Seva Sankalp",
+        cf_btn: "Download Certificate (PNG)",
         gal_title: "Photo Gallery (Click Any Photo to Enlarge)",
         gal_sub: "Tap any photo below to view in full screen and join that Seva drive",
         don_title: "Contribute to Our Seva Mission",
