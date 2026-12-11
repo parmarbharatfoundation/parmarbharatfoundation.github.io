@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seva Poster & Story Maker | Parmar Bharat Foundation Gandhinagar</title>
+  <meta name="description" content="Create custom HD Birthday, Anniversary, Shradhanjali, and Annadan Seva Post & WhatsApp Story cards with Parmar Bharat Foundation (Reg No: E/177472), Gandhinagar." />
+  <link rel="canonical" href="https://parmarbharatfoundation.github.io/card.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-dark: #091a2b;
+      --teal: #0d9488;
+      --gold: #d97706;
+      --bg: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans Gujarati', 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+    .top-strip {
+      background: var(--navy-dark);
+      color: #fde68a;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 10px;
+      text-align: center;
+    }
+    header {
+      background: #fff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 12px rgba(15, 41, 66, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-bar {
+      max-width: 1120px;
+      margin: auto;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      transform: scale(1.1);
+    }
+    .brand h1 { font-size: 0.98rem; color: var(--navy); font-weight: 800; line-height: 1.2; }
+    .brand span { font-size: 0.7rem; color: var(--teal); font-weight: 700; display: block; }
+    .back-btn {
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 24px auto 50px;
+      padding: 0 14px;
+    }
+    .page-head {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .page-head h2 { color: var(--navy); font-size: 1.55rem; font-weight: 800; }
+    .page-head p { color: var(--muted); font-size: 0.9rem; max-width: 680px; margin: 4px auto 0; }
+
+    .builder-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+    @media (min-width: 860px) {
+      .builder-grid { grid-template-columns: 420px 1fr; }
+    }
+
+    .form-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 8px 25px rgba(15, 41, 66, 0.08);
+      border-top: 5px solid var(--gold);
+    }
+    .form-card label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+    .form-card input[type="text"],
+    .form-card select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      margin-bottom: 13px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .file-box {
+      border: 2px dashed var(--teal);
+      background: #f0fdfa;
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 13px;
+      cursor: pointer;
+    }
+    .file-box input { width: 100%; font-size: 0.84rem; }
+
+    .sliders {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+    .sliders label { font-size: 0.78rem; margin-bottom: 2px; }
+    .sliders input[type="range"] { width: 100%; margin-bottom: 6px; accent-color: var(--navy); }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 28px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #fff;
+      transition: 0.2s;
+    }
+    .btn-gold { background: var(--gold); }
+    .btn-navy { background: var(--navy); }
+    .btn-wa { background: #25D366; }
+
+    /* Preview Area */
+    .preview-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 18px 14px;
+      box-shadow: 0 8px 25px rgba(15, 41, 66, 0.08);
+      border-top: 5px solid var(--teal);
+      text-align: center;
+    }
+    .mode-tabs {
+      display: inline-flex;
+      background: #e2e8f0;
+      padding: 4px;
+      border-radius: 24px;
+      margin-bottom: 14px;
+      gap: 4px;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    .mode-btn.active {
+      background: var(--navy);
+      color: #fff;
+    }
+    .canvas-holder {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f1f5f9;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid #cbd5e1;
+    }
+    canvas#previewCanvas {
+      max-width: 100%;
+      max-height: 540px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+    footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px 14px;
+      font-size: 0.82rem;
+      border-top: 4px solid var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-strip">
+    ✅ Parmar Bharat Foundation (Reg No: E/177472) • HD Seva Post & Insta Story Generator
+  </div>
+
+  <header>
+    <div class="nav-bar">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="Parmar Bharat Foundation">
+        <div>
+          <h1>પરમાર ભરત ફાઉન્ડેશન</h1>
+          <span>HD Seva Card & Story Studio</span>
+        </div>
+      </a>
+      <a href="index.html" class="back-btn"><i class="fas fa-home"></i> Home</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-head">
+      <h2>🎨 સેવા-વાઈઝ કસ્ટમ HD Post & Insta Story બનાવો</h2>
+      <p>જન્મદિવસ, લગ્નતિથિ, શ્રદ્ધાંજલિ કે અન્નદાન સેવા માટે દાતાનો ફોટો અને નામ નાખો — તરત જ HD Instagram Post (1080×1080) અને WhatsApp/Insta Story (1080×1920) ડાઉનલોડ કરો.</p>
+    </div>
+
+    <div class="builder-grid">
+      <!-- Left Controls -->
+      <div class="form-card">
+        <label>૧. પ્રસંગ / સેવા પસંદ કરો (Select Occasion) *</label>
+        <select id="occasionType" onchange="drawPreview()">
+          <option value="birthday">🎂 જન્મદિવસ નિમિત્તે બાળ ભોજન સેવા (Birthday Seva)</option>
+          <option value="anniversary">🎊 લગ્નતિથિ / શુભ પ્રસંગ સેવા (Anniversary / Auspicious)</option>
+          <option value="shradhanjali">🙏 સ્વજનની પુણ્યતિથિ / શ્રદ્ધાંજલિ સેવા (Memorial)</option>
+          <option value="annadan">🍲 અન્નદાન મહાદાન / ઝૂંપડપટ્ટી ભોજન સેવા</option>
+          <option value="winter">🧥 શિયાળુ જેકેટ અને ચપ્પલ વિતરણ સેવા</option>
+        </select>
+
+        <label>૨. દાતા / સ્વજનનું નામ (Name on Card) *</label>
+        <input type="text" id="donorName" placeholder="દા.ત. રાજેશભાઈ પટેલ (અથવા સ્વ. રમેશભાઈ પટેલ)" oninput="drawPreview()">
+
+        <label>૩. શહેર / ગામ અને વિશેષ નોંધ (City / Message)</label>
+        <input type="text" id="donorCity" placeholder="દા.ત. ગાંધીનગર • 100 બાળકોને ગરમ ભોજન સેવા" oninput="drawPreview()">
+
+        <label>૪. દાતા / સ્વજનનો ફોટો અપલોડ કરો (Upload Photo) *</label>
+        <div class="file-box">
+          <input type="file" id="photoInput" accept="image/*" onchange="handlePhoto(event)">
+          <small style="color:var(--muted); display:block; margin-top:4px;">ગોળ ફ્રેમમાં ચહેરો બરાબર સેટ કરવા નીચેના સ્લાઇડર વાપરો</small>
+        </div>
+
+        <div class="sliders">
+          <label>ફોટો ઝૂમ (Zoom): <span id="zoomVal">100%</span></label>
+          <input type="range" id="photoZoom" min="80" max="200" value="100" oninput="document.getElementById('zoomVal').textContent=this.value+'%'; drawPreview()">
+          <label>ફોટો ઉપર-નીચે સેટ કરો (Face Position):</label>
+          <input type="range" id="photoY" min="-150" max="150" value="0" oninput="drawPreview()">
+        </div>
+
+        <div class="btn-group">
+          <button type="button" class="btn btn-gold" onclick="downloadHD('post')">
+            <i class="fas fa-image"></i> Download HD Insta Post (1080×1080)
+          </button>
+          <button type="button" class="btn btn-navy" onclick="downloadHD('story')">
+            <i class="fas fa-mobile-alt"></i> Download HD Insta Story (1080×1920)
+          </button>
+          <button type="button" class="btn btn-wa" onclick="shareWA()">
+            <i class="fab fa-whatsapp"></i> WhatsApp પર સેવા વિગત મોકલો
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Live Preview -->
+      <div class="preview-card">
+        <div class="mode-tabs">
+          <button type="button" class="mode-btn active" id="tabPost" onclick="setMode('post')">📱 Insta Post Preview (1:1)</button>
+          <button type="button" class="mode-btn" id="tabStory" onclick="setMode('story')">📲 Insta Story Preview (9:16)</button>
+        </div>
+
+        <div class="canvas-holder">
+          <canvas id="previewCanvas" width="1080" height="1080"></canvas>
+        </div>
+        <p style="font-size:0.8rem; color:var(--muted); margin-top:10px;">
+          💡 ડાઉનલોડ બટન દબાવતા ફુલ <b>1080px HD</b> ક્વોલિટીમાં ઇમેજ સેવ થશે.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Parmar Bharat Foundation (પરમાર ભરત ફાઉન્ડેશન) • Gandhinagar, Gujarat</strong></p>
+    <p>Reg No: E/177472 | Helpline: +91 95124 57008 | Instagram: @parmarbharat02</p>
+  </footer>
+
+  <script>
+    let currentMode = 'post';
+    let donorImg = null;
+    const logoImg = new Image();
+    logoImg.crossOrigin = "anonymous";
+    logoImg.src = "logo.png";
+    logoImg.onload = () => drawPreview();
+
+    const themes = {
+      birthday: {
+        bgTop: "#091a2b",
+        bgBot: "#0f2942",
+        accent: "#f59e0b",
+        pillBg: "#fef3c7",
+        pillText: "#92400e",
+        badge: "🎂 જન્મદિવસ નિમિત્તે વિશેષ સેવા સંકલ્પ",
+        headline: "જન્મદિવસની ખૂબ ખૂબ શુભેચ્છાઓ!",
+        subline: "પોતાના જન્મદિવસની ખુશી ઝૂંપડપટ્ટીના ભૂખ્યા બાળકોને ગરમ ભોજન અને મીઠાઈ જમાડીને ઉજવવા બદલ હૃદયપૂર્વક આભાર.",
+        footerTag: "માનવ સેવા એ જ પ્રભુ સેવા 🙏"
+      },
+      anniversary: {
+        bgTop: "#062c30",
+        bgBot: "#0f2942",
+        accent: "#14b8a6",
+        pillBg: "#ccfbf1",
+        pillText: "#115e59",
+        badge: "🎊 શુભ લગ્નતિથિ / મંગલ પ્રસંગ સેવા",
+        headline: "શુભ પ્રસંગની અનંત શુભેચ્છાઓ!",
+        subline: "પરિવારના શુભ પ્રસંગ નિમિત્તે જરૂરિયાતમંદ બાળકોને અન્નદાન અને વસ્ત્ર સહયોગ આપવા બદલ સંસ્થા વતી ખૂબ ખૂબ આભાર.",
+        footerTag: "દુઆઓ સાથે યાદગાર ઉજવણી ✨"
+      },
+      shradhanjali: {
+        bgTop: "#1e293b",
+        bgBot: "#0f172a",
+        accent: "#fbbf24",
+        pillBg: "#fef9c3",
+        pillText: "#854d0e",
+        badge: "🙏 ભાવભીની શ્રદ્ધાંજલિ • અન્નદાન મહાદાન",
+        headline: "સ્વજનની પુણ્યસ્મૃતિમાં શ્રદ્ધાંજલિ",
+        subline: "પરમ કૃપાળુ પરમાત્મા દિવંગત આત્માને શાંતિ અર્પે એ જ પ્રાર્થના. તેમની સ્મૃતિમાં જરૂરિયાતમંદ બાળકોને ભોજન સેવા અર્પણ.",
+        footerTag: "ૐ શાંતિ • શ્રદ્ધાંજલિ સેવા સંકલ્પ 🙏"
+      },
+      annadan: {
+        bgTop: "#091a2b",
+        bgBot: "#134e4a",
+        accent: "#f59e0b",
+        pillBg: "#dcfce7",
+        pillText: "#166534",
+        badge: "🍲 અન્નદાન મહાદાન • સેવા સન્માન પત્ર",
+        headline: "નિઃસ્વાર્થ સેવા બદલ હૃદયપૂર્વક આભાર",
+        subline: "ઝૂંપડપટ્ટીના ભૂખ્યા બાળકો અને વડીલોના ભોજન માટે આપેલા અમૂલ્ય યોગદાન બદલ Parmar Bharat Foundation આપનો આભાર માને છે.",
+        footerTag: "કોઈ બાળક ભૂખ્યું ન સૂવે ❤️"
+      },
+      winter: {
+        bgTop: "#0f2942",
+        bgBot: "#1e3a8a",
+        accent: "#38bdf8",
+        pillBg: "#e0f2fe",
+        pillText: "#075985",
+        badge: "🧥 શિયાળુ જેકેટ & ફૂટવેર સેવા અભિયાન",
+        headline: "માનવતાના કાર્યમાં સહયોગ બદલ આભાર",
+        subline: "ગરીબ બાળકોને ઠંડીથી બચાવવા ગરમ જેકેટ અને ચપ્પલ વિતરણ સેવામાં જોડાવા બદલ સંસ્થા વતી હૃદયપૂર્વક આભાર.",
+        footerTag: "ચાલો આપણા બાળકોને આપણે મદદ કરીએ 🤝"
+      }
+    };
+
+    function setMode(mode) {
+      currentMode = mode;
+      document.getElementById('tabPost').classList.toggle('active', mode === 'post');
+      document.getElementById('tabStory').classList.toggle('active', mode === 'story');
+      drawPreview();
+    }
+
+    function handlePhoto(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        const img = new Image();
+        img.onload = function() {
+          donorImg = img;
+          drawPreview();
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+      const words = text.split(' ');
+      let line = '';
+      let currY = y;
+      for (let n = 0; n < words.length; n++) {
+        const testLine = line + words[n] + ' ';
+        const metrics = ctx.measureText(testLine);
+        if (metrics.width > maxWidth && n > 0) {
+          ctx.fillText(line.trim(), x, currY);
+          line = words[n] + ' ';
+          currY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      ctx.fillText(line.trim(), x, currY);
+      return currY;
+    }
+
+    function renderCardToCanvas(canvas, mode) {
+      const isStory = (mode === 'story');
+      const W = 1080;
+      const H = isStory ? 1920 : 1080;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const type = document.getElementById('occasionType').value;
+      const t = themes[type];
+      const name = document.getElementById('donorName').value.trim() || "શ્રી દાતાશ્રીનું નામ";
+      const city = document.getElementById('donorCity').value.trim() || "ગાંધીનગર, ગુજરાત • નિઃસ્વાર્થ સેવા સંકલ્પ";
+      const zoom = parseInt(document.getElementById('photoZoom').value, 10) / 100;
+      const offsetY = parseInt(document.getElementById('photoY').value, 10);
+
+      // 1. Background Gradient
+      const grad = ctx.createLinearGradient(0, 0, W, H);
+      grad.addColorStop(0, t.bgTop);
+      grad.addColorStop(1, t.bgBot);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle decorative circles
+      ctx.save();
+      ctx.fillStyle = "rgba(255, 255, 255, 0.03)";
+      ctx.beginPath();
+      ctx.arc(W * 0.85, H * 0.15, 280, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(W * 0.15, H * 0.85, 320, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      // 2. Outer Gold Border Frame
+      const pad = 34;
+      ctx.strokeStyle = t.accent;
+      ctx.lineWidth = 6;
+      ctx.strokeRect(pad, pad, W - pad * 2, H - pad * 2);
+
+      // 3. Top Header Bar (Foundation Logo + Name)
+      const topY = isStory ? 130 : 82;
+      const logoSize = isStory ? 130 : 105;
+      const logoX = 85;
+
+      // White circle behind logo
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(logoX + logoSize / 2, topY + logoSize / 2, logoSize / 2 + 4, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      ctx.clip();
+      if (logoImg.complete && logoImg.naturalWidth > 0) {
+        ctx.drawImage(logoImg, logoX, topY, logoSize, logoSize);
+      }
+      ctx.restore();
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#ffffff";
+      ctx.font = `800 ${isStory ? 44 : 38}px 'Poppins', 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText("PARMAR BHARAT FOUNDATION", logoX + logoSize + 24, topY + (isStory ? 52 : 42));
+
+      ctx.fillStyle = "#fde68a";
+      ctx.font = `700 ${isStory ? 28 : 24}px 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText("પરમાર ભરત ફાઉન્ડેશન • Reg No: E/177472 • ગાંધીનગર", logoX + logoSize + 24, topY + (isStory ? 96 : 80));
+
+      // Divider line
+      const divY = topY + logoSize + (isStory ? 45 : 26);
+      ctx.strokeStyle = "rgba(255,255,255,0.2)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(75, divY);
+      ctx.lineTo(W - 75, divY);
+      ctx.stroke();
+
+      // 4. Occasion Badge Pill
+      ctx.textAlign = "center";
+      const badgeY = divY + (isStory ? 75 : 46);
+      const pillW = isStory ? 760 : 680;
+      const pillH = isStory ? 64 : 52;
+      ctx.fillStyle = t.pillBg;
+      ctx.beginPath();
+      ctx.roundRect((W - pillW) / 2, badgeY - pillH + 14, pillW, pillH, 30);
+      ctx.fill();
+
+      ctx.fillStyle = t.pillText;
+      ctx.font = `800 ${isStory ? 30 : 25}px 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText(t.badge, W / 2, badgeY);
+
+      // 5. Circular Donor Photo
+      const photoR = isStory ? 235 : 165;
+      const photoCenterY = badgeY + (isStory ? 315 : 210);
+
+      // Glow ring
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(W / 2, photoCenterY, photoR + 14, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(245, 158, 11, 0.25)";
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(W / 2, photoCenterY, photoR + 6, 0, Math.PI * 2);
+      ctx.fillStyle = t.accent;
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(W / 2, photoCenterY, photoR, 0, Math.PI * 2);
+      ctx.fillStyle = "#e2e8f0";
+      ctx.fill();
+      ctx.clip();
+
+      if (donorImg) {
+        const aspect = donorImg.width / donorImg.height;
+        let drawW, drawH;
+        if (aspect > 1) {
+          drawH = photoR * 2 * zoom;
+          drawW = drawH * aspect;
+        } else {
+          drawW = photoR * 2 * zoom;
+          drawH = drawW / aspect;
+        }
+        ctx.drawImage(
+          donorImg,
+          W / 2 - drawW / 2,
+          photoCenterY - drawH / 2 + offsetY,
+          drawW,
+          drawH
+        );
+      } else {
+        ctx.fillStyle = "#0f2942";
+        ctx.font = "700 32px 'Noto Sans Gujarati', sans-serif";
+        ctx.fillText("દાતાનો ફોટો", W / 2, photoCenterY + 10);
+      }
+      ctx.restore();
+
+      // 6. Donor Name & City
+      const nameY = photoCenterY + photoR + (isStory ? 95 : 64);
+      ctx.fillStyle = "#fbbf24";
+      ctx.font = `800 ${isStory ? 58 : 46}px 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText(name, W / 2, nameY);
+
+      const cityY = nameY + (isStory ? 54 : 40);
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = `700 ${isStory ? 32 : 25}px 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText(city, W / 2, cityY);
+
+      // 7. Main Blessing / Appreciation Text Box
+      const boxY = cityY + (isStory ? 55 : 28);
+      const boxH = isStory ? 340 : 215;
+      ctx.fillStyle = "rgba(255, 255, 255, 0.08)";
+      ctx.beginPath();
+      ctx.roundRect(75, boxY, W - 150, boxH, 24);
+      ctx.fill();
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = `800 ${isStory ? 40 : 31}px 'Noto Sans Gujarati', sans-serif`;
+      ctx.fillText(t.headline, W / 2, boxY + (isStory ? 75 : 52));
+
+      ctx.fillStyle = "#e2e8f0";
+      ctx.font = `600 ${isStory ? 30 : 23}px 'Noto Sans Gujarati', sans-serif`;
+      wrapText(ctx, t.subline, W / 2, boxY + (isStory ? 140 : 100), W - 210, isStory ? 46 : 35);
+
+      // 8. Bottom Footer Strip (Contact + Social + Founder)
+      const footY = H - (isStory ? 185 : 112);
+      ctx.fillStyle = t.accent;
+      ctx.beginPath();
+      ctx.roundRect(75, footY, W - 150, isStory ? 110 : 66, 18);
+      ctx.fill();
+
+      ctx.fillStyle = "#091a2b";
+      ctx.font = `800 ${isStory ? 30 : 23}px 'Noto Sans Gujarati', 'Poppins', sans-serif`;
+      ctx.fillText(
+        isStory
+          ? `${t.footerTag}  •  સેવા સંપર્ક: +91 95124 57008`
+          : `${t.footerTag}  |  Helpline: +91 95124 57008  |  @parmarbharat02`,
+        W / 2,
+        footY + (isStory ? 46 : 41)
+      );
+
+      if (isStory) {
+        ctx.font = "700 25px 'Poppins', sans-serif";
+        ctx.fillText("parmarbharatfoundation.github.io  •  Insta: @parmarbharat02", W / 2, footY + 86);
+      }
+    }
+
+    function drawPreview() {
+      const canvas = document.getElementById('previewCanvas');
+      renderCardToCanvas(canvas, currentMode);
+    }
+
+    function downloadHD(mode) {
+      const offscreen = document.createElement('canvas');
+      renderCardToCanvas(offscreen, mode);
+      const name = (document.getElementById('donorName').value.trim() || 'Seva').replace(/\s+/g, '_');
+      const link = document.createElement('a');
+      link.download = `ParmarBharat-${mode.toUpperCase()}-${name}.png`;
+      link.href = offscreen.toDataURL('image/png', 1.0);
+      link.click();
+    }
+
+    function shareWA() {
+      const occ = document.getElementById('occasionType').selectedOptions[0].text;
+      const name = document.getElementById('donorName').value.trim() || "દાતાશ્રી";
+      const city = document.getElementById('donorCity').value.trim() || "ગાંધીનગર";
+      const msg = `🙏 *જય હિન્દ — Parmar Bharat Foundation*\n\n` +
+                  `✨ *સેવા પોસ્ટર & સ્ટોરી કાર્ડ વિગત:*\n` +
+                  `👤 *નામ:* ${name}\n` +
+                  `🎉 *પ્રસંગ:* ${occ}\n` +
+                  `📍 *વિગત:* ${city}\n\n` +
+                  `🌐 https://parmarbharatfoundation.github.io/card.html`;
+      window.location.href = `https://api.whatsapp.com/send?phone=919512457008&text=${encodeURIComponent(msg)}`;
+    }
+
+    // Initial Draw
+    drawPreview();
+  </script>
+</body>
+</html>
