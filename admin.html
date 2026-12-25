@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | Parmar Bharat Foundation</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <style>
+    :root { --navy: #0f2942; --navy-dark: #091a2b; --teal: #0d9488; --gold: #d97706; --bg: #f1f5f9; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans Gujarati', 'Poppins', sans-serif; background: var(--bg); color: #1e293b; }
+
+    /* Login Screen */
+    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; background: linear-gradient(135deg, var(--navy-dark), var(--navy)); }
+    .login-card { background: #fff; max-width: 400px; width: 100%; border-radius: 18px; padding: 28px 22px; text-align: center; border-top: 5px solid var(--gold); box-shadow: 0 14px 40px rgba(0,0,0,0.3); }
+    .login-card img { width: 80px; height: 80px; object-fit: contain; margin-bottom: 10px; }
+    .login-card h2 { color: var(--navy); font-size: 1.35rem; margin-bottom: 6px; }
+    .login-card p { font-size: 0.85rem; color: #64748b; margin-bottom: 18px; }
+    .login-card input { width: 100%; padding: 11px 14px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 0.95rem; margin-bottom: 12px; }
+    .btn { width: 100%; padding: 11px 16px; border: none; border-radius: 26px; font-weight: 700; font-size: 0.92rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; color: #fff; transition: 0.2s; }
+    .btn-gold { background: var(--gold); }
+    .btn-navy { background: var(--navy); }
+    .btn-teal { background: var(--teal); }
+    .btn-danger { background: #dc2626; width: auto; padding: 7px 14px; font-size: 0.8rem; }
+
+    /* Dashboard */
+    .admin-app { display: none; }
+    header { background: var(--navy-dark); color: #fff; padding: 12px 16px; border-bottom: 4px solid var(--gold); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .head-brand { display: flex; align-items: center; gap: 10px; }
+    .head-brand img { width: 42px; height: 42px; border-radius: 50%; background: #fff; padding: 2px; object-fit: contain; }
+    .head-brand h1 { font-size: 1.05rem; }
+    .head-actions { display: flex; gap: 8px; align-items: center; }
+
+    .container { max-width: 1120px; margin: 24px auto; padding: 0 14px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    @media (min-width: 860px) { .container { grid-template-columns: 1fr 1fr; } }
+
+    .panel { background: #fff; border-radius: 16px; padding: 20px 18px; box-shadow: 0 6px 20px rgba(15,41,66,0.08); border-top: 5px solid var(--teal); }
+    .panel.gold-top { border-top-color: var(--gold); }
+    .panel h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 6px; }
+    .panel p.sub { font-size: 0.83rem; color: #64748b; margin-bottom: 14px; }
+    label { display: block; font-size: 0.83rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    input, select { width: 100%; padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; margin-bottom: 11px; font-family: inherit; font-size: 0.9rem; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .btn-row .btn { flex: 1; min-width: 150px; }
+    .status-msg { margin-top: 10px; font-size: 0.84rem; font-weight: 700; color: #166534; background: #dcfce7; padding: 8px 12px; border-radius: 8px; display: none; }
+
+    /* Certificate Preview */
+    .seva-cert { width: 100%; max-width: 420px; margin: 14px auto 0; background: linear-gradient(180deg, #fffdf7 0%, #fffbeb 100%); border: 4px double var(--gold); border-radius: 14px; padding: 18px 16px; text-align: center; box-shadow: 0 8px 22px rgba(15,41,66,0.12); }
+    .cert-head { display: flex; align-items: center; justify-content: center; gap: 10px; border-bottom: 1.5px solid #fde68a; padding-bottom: 10px; margin-bottom: 10px; }
+    .cert-head img { width: 46px; height: 46px; object-fit: contain; }
+    .cert-head h4 { font-size: 0.95rem; color: var(--navy); font-weight: 800; text-align: left; }
+    .cert-head span { font-size: 0.68rem; color: var(--teal); font-weight: 700; display: block; text-align: left; }
+    .cert-title { background: var(--navy); color: #fbbf24; font-size: 0.74rem; font-weight: 800; padding: 4px 14px; border-radius: 20px; display: inline-block; margin-bottom: 8px; }
+    .cert-donor { font-size: 1.25rem; font-weight: 800; color: var(--navy); margin: 4px 0; border-bottom: 1.5px dashed var(--gold); display: inline-block; padding: 0 12px 2px; }
+    .cert-text { font-size: 0.82rem; color: #334155; margin: 8px 0; line-height: 1.5; }
+    .cert-amt-pill { background: #dcfce7; color: #166534; font-weight: 800; font-size: 0.84rem; padding: 4px 12px; border-radius: 12px; display: inline-block; margin-bottom: 10px; }
+    .cert-sign { display: flex; justify-content: space-between; align-items: flex-end; font-size: 0.72rem; color: #64748b; border-top: 1px solid #fde68a; padding-top: 8px; }
+
+    .quick-links { grid-column: 1 / -1; background: #fff; border-radius: 14px; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+  </style>
+</head>
+<body>
+
+  <!-- Login Screen -->
+  <div class="login-wrap" id="loginScreen">
+    <div class="login-card">
+      <img src="logo.png" alt="Logo">
+      <h2>🔒 એડમિન પેનલ લોગિન</h2>
+      <p>Parmar Bharat Foundation — ફક્ત ઓથોરાઇઝ્ડ એડમિન માટે</p>
+      <form onsubmit="doLogin(event)">
+        <input type="password" id="adminPass" placeholder="Admin Password દાખલ કરો" required>
+        <button type="submit" class="btn btn-gold"><i class="fas fa-lock-open"></i> લોગિન કરો</button>
+      </form>
+      <p id="loginErr" style="color:#dc2626; font-weight:700; margin-top:10px; display:none;">ખોટો પાસવર્ડ! ફરી પ્રયાસ કરો.</p>
+      <a href="index.html" style="display:inline-block; margin-top:14px; font-size:0.84rem; color:var(--navy); font-weight:700; text-decoration:none;">← વેબસાઇટ પર પાછા જાઓ</a>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard -->
+  <div class="admin-app" id="adminApp">
+    <header>
+      <div class="head-brand">
+        <img src="logo.png" alt="Logo">
+        <div>
+          <h1>PBF Admin Dashboard</h1>
+          <small style="color:#fde68a;">Reg No: E/177472 • Gandhinagar</small>
+        </div>
+      </div>
+      <div class="head-actions">
+        <a href="index.html" class="btn btn-teal" style="width:auto; padding:7px 14px; font-size:0.8rem;"><i class="fas fa-globe"></i> View Site</a>
+        <button class="btn btn-danger" onclick="doLogout()"><i class="fas fa-sign-out-alt"></i> Logout</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Quick Links Bar -->
+      <div class="quick-links">
+        <div><strong>✨ ઝડપી ટૂલ્સ:</strong> સેલિબ્રેશન અને દાતાઓના HD પોસ્ટર માટે સીધું ખોલો</div>
+        <a href="card.html" class="btn btn-gold" style="width:auto; padding:8px 18px; font-size:0.85rem;"><i class="fas fa-palette"></i> Open HD Post & Story Maker</a>
+      </div>
+
+      <!-- 1. Dynamic Social Media Stats Manager -->
+      <div class="panel">
+        <h3>📊 ૧. ડાયનેમિક સોશિયલ મીડિયા આંકડા અપડેટ</h3>
+        <p class="sub">અહીં Facebook, Instagram અને YouTube ના ફોલોવર્સ લખો (દા.ત. `36K`, `40K+`). સેવ કરતાં જ `index.html` માં રિફ્લેક્ટ થઈ જશે.</p>
+
+        <label>Instagram Followers (દા.ત. 37.1K+)</label>
+        <input type="text" id="inIg" value="37.1K+">
+
+        <label>Facebook Followers (દા.ત. 36K)</label>
+        <input type="text" id="inFb" value="15K+">
+
+        <label>YouTube Subscribers (દા.ત. 1.5K+)</label>
+        <input type="text" id="inYt" value="1.2K+">
+
+        <label>Total Seva Posts (દા.ત. 900+)</label>
+        <input type="text" id="inPosts" value="874+">
+
+        <label>Helpline Number</label>
+        <input type="text" id="inHelp" value="95124 57008">
+
+        <div class="btn-row">
+          <button class="btn btn-teal" onclick="saveStats()"><i class="fas fa-save"></i> Save & Apply Live</button>
+          <button class="btn btn-navy" onclick="downloadStatsJson()"><i class="fas fa-download"></i> Download stats.json</button>
+        </div>
+        <div class="status-msg" id="statsMsg"></div>
+      </div>
+
+      <!-- 2. Admin-Only Official Seva Certificate Generator -->
+      <div class="panel gold-top">
+        <h3>📜 ૨. ઓફિશિયલ સેવા સર્ટિફિકેટ જનરેટર (Admin Only)</h3>
+        <p class="sub">દાતાએ દાન આપ્યું હોય ત્યારે અહીંથી સત્તાવાર આભાર સર્ટિફિકેટ બનાવી PNG ડાઉનલોડ કરી તેમને WhatsApp કરો.</p>
+
+        <label>દાતાનું પૂરું નામ (Donor Name) *</label>
+        <input type="text" id="cDonorName" placeholder="દા.ત. રાજેશભાઈ પટેલ" oninput="updateCert()">
+
+        <label>સહયોગ રકમ (Amount)</label>
+        <input type="text" id="cAmount" placeholder="દા.ત. ₹1,100" oninput="updateCert()">
+
+        <label>રસીદ નંબર (Receipt No.)</label>
+        <input type="text" id="cReceipt" value="PBF-2026-001" oninput="updateCert()">
+
+        <label>પ્રસંગ / સેવા સંકલ્પ</label>
+        <select id="cOccasion" onchange="updateCert()">
+          <option value="ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા">ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા</option>
+          <option value="જન્મદિવસ નિમિત્તે બાળ ભોજન સેવા">જન્મદિવસ નિમિત્તે બાળ ભોજન સેવા</option>
+          <option value="શુભ પ્રસંગ / લગ્નતિથિ સેવા સંકલ્પ">શુભ પ્રસંગ / લગ્નતિથિ સેવા સંકલ્પ</option>
+          <option value="સ્વજનની પુણ્યતિથિ શ્રદ્ધાંજલિ સેવા">સ્વજનની પુણ્યતિથિ શ્રદ્ધાંજલિ સેવા</option>
+          <option value="શિયાળુ જેકેટ અને ચપ્પલ વિતરણ સેવા">શિયાળુ જેકેટ અને ચપ્પલ વિતરણ સેવા</option>
+        </select>
+
+        <button class="btn btn-gold" onclick="downloadCert()"><i class="fas fa-download"></i> Download Official Certificate (PNG)</button>
+
+        <!-- Certificate Preview -->
+        <div class="seva-cert" id="sevaCertCard">
+          <div class="cert-head">
+            <img src="logo.png" alt="Logo">
+            <div>
+              <h4>PARMAR BHARAT FOUNDATION</h4>
+              <span>Reg No: E/177472 • Gandhinagar, Gujarat</span>
+            </div>
+          </div>
+          <div class="cert-title">OFFICIAL CERTIFICATE OF SEVA</div>
+          <p style="font-size:0.76rem; color:#64748b;">આ સર્ટિફિકેટ સપ્રેમ એનાયત કરવામાં આવે છે:</p>
+          <div class="cert-donor" id="certDisplayDonor">શ્રી દાતાશ્રીનું નામ</div>
+          <p class="cert-text">
+            તેમના <strong id="certDisplayOcc" style="color:var(--navy);">ઝૂંપડપટ્ટીના બાળકોને અન્નદાન સેવા</strong> અંતર્ગત આપેલા નિઃસ્વાર્થ યોગદાન બદલ સંસ્થા હૃદયપૂર્વક આભાર વ્યક્ત કરે છે.
+          </p>
+          <div class="cert-amt-pill" id="certDisplayAmt">સેવા યોગદાન • Receipt #PBF-2026-001</div>
+          <div class="cert-sign">
+            <span>Date: <b id="certDate"></b></span>
+            <span style="text-align:right; color:var(--navy);"><b>Parmar Bharatbhai</b><br>Founder & President</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Security: Admin Password (Change this to your secret password)
+    const ADMIN_PASS = "PBF@2026";
+
+    function checkSession() {
+      if (sessionStorage.getItem('pbf_admin_logged') === '1') {
+        document.getElementById('loginScreen').style.display = 'none';
+        document.getElementById('adminApp').style.display = 'block';
+        loadExistingStats();
+      }
+    }
+    checkSession();
+
+    function doLogin(e) {
+      e.preventDefault();
+      const val = document.getElementById('adminPass').value;
+      if (val === ADMIN_PASS) {
+        sessionStorage.setItem('pbf_admin_logged', '1');
+        document.getElementById('loginErr').style.display = 'none';
+        checkSession();
+      } else {
+        document.getElementById('loginErr').style.display = 'block';
+      }
+    }
+    function doLogout() {
+      sessionStorage.removeItem('pbf_admin_logged');
+      location.reload();
+    }
+
+    // Dynamic Stats Manager
+    async function loadExistingStats() {
+      let data = { instagram: "37.1K+", facebook: "15K+", youtube: "1.2K+", posts: "874+", helpline: "95124 57008" };
+      try {
+        const res = await fetch('stats.json?v=' + Date.now());
+        if (res.ok) data = { ...data, ...(await res.json()) };
+      } catch (e) {}
+      const local = localStorage.getItem('pbf_dynamic_stats');
+      if (local) data = { ...data, ...JSON.parse(local) };
+
+      document.getElementById('inIg').value = data.instagram;
+      document.getElementById('inFb').value = data.facebook;
+      document.getElementById('inYt').value = data.youtube;
+      document.getElementById('inPosts').value = data.posts;
+      document.getElementById('inHelp').value = data.helpline;
+    }
+
+    function getStatsObj() {
+      const today = new Date().toISOString().split('T')[0];
+      return {
+        instagram: document.getElementById('inIg').value.trim(),
+        facebook: document.getElementById('inFb').value.trim(),
+        youtube: document.getElementById('inYt').value.trim(),
+        posts: document.getElementById('inPosts').value.trim(),
+        helpline: document.getElementById('inHelp').value.trim(),
+        updatedAt: today
+      };
+    }
+
+    function saveStats() {
+      const obj = getStatsObj();
+      localStorage.setItem('pbf_dynamic_stats', JSON.stringify(obj));
+      const msg = document.getElementById('statsMsg');
+      msg.style.display = 'block';
+      msg.textContent = "✅ સેવ થઈ ગયું! 'View Site' પર ક્લિક કરીને લાઈવ ચેક કરો. (બધા યુઝર્સ માટે 'Download stats.json' કરી GitHub પર અપલોડ કરો.)";
+    }
+
+    function downloadStatsJson() {
+      const obj = getStatsObj();
+      localStorage.setItem('pbf_dynamic_stats', JSON.stringify(obj));
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'stats.json';
+      a.click();
+    }
+
+    // Certificate Generator
+    const d = new Date();
+    document.getElementById('certDate').textContent = `${d.getDate()}/${d.getMonth()+1}/${d.getFullYear()}`;
+
+    function updateCert() {
+      const donor = document.getElementById('cDonorName').value.trim();
+      const amt = document.getElementById('cAmount').value.trim();
+      const rec = document.getElementById('cReceipt').value.trim() || 'PBF-2026';
+      const occ = document.getElementById('cOccasion').value;
+
+      document.getElementById('certDisplayDonor').textContent = donor || "શ્રી દાતાશ્રીનું નામ";
+      document.getElementById('certDisplayOcc').textContent = occ;
+      document.getElementById('certDisplayAmt').textContent = amt ? `સેવા યોગદાન: ${amt} • Receipt #${rec}` : `સેવા યોગદાન • Receipt #${rec}`;
+    }
+
+    function downloadCert() {
+      const donor = document.getElementById('cDonorName').value.trim();
+      if (!donor) { alert("કૃપા કરીને દાતાનું નામ લખો!"); return; }
+      html2canvas(document.getElementById('sevaCertCard'), { scale: 2, useCORS: true }).then(canvas => {
+        const link = document.createElement('a');
+        link.download = `PBF-Official-Certificate-${donor.replace(/\s+/g, '_')}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+  </script>
+</body>
+</html>
